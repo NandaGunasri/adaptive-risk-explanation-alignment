@@ -1,0 +1,4030 @@
+PROJECT AUDIT REPORT - 10/29/2026 21:45:40
+
+===== GIT STATUS =====
+git : fatal: not a git repository (or any of the 
+parent directories): .git
+At line:9 char:1
++ git status --short --branch 2>&1 | Out-String | 
+Add-Content $out
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (fatal:  
+   not a gi...ectories): .git:String) [], RemoteExc  
+  eption
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+git : fatal: not a git repository (or any of the 
+parent directories): .git
+At line:10 char:1
++ git log -5 --oneline 2>&1 | Out-String | 
+Add-Content $out
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (fatal:  
+   not a gi...ectories): .git:String) [], RemoteExc  
+  eption
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+
+===== FILE TREE =====
+\.gitignore
+\project_audit_report.txt
+\README.md
+\requirements.txt
+\dashboard\app.py
+\data\processed\feature_matrix_v1.parquet
+\data\processed\master_behavioral_matrix.parquet
+\data\processed\README.txt
+\data\processed\synthetic_user_day_features.csv
+\data\raw\README.txt
+\data\reference\answers\insiders.csv
+\data\reference\answers\license.txt
+\data\reference\answers\r2.csv
+\data\reference\answers\r3.1-1.csv
+\data\reference\answers\r3.1-2.csv
+\data\reference\answers\r3.2-1.csv
+\data\reference\answers\r3.2-2.csv
+\data\reference\answers\r4.1-1.csv
+\data\reference\answers\r4.1-2.csv
+\data\reference\answers\r4.1-3.csv
+\data\reference\answers\r5.1-1.csv
+\data\reference\answers\r5.1-2.csv
+\data\reference\answers\r5.1-3.csv
+\data\reference\answers\r5.1-4.csv
+\data\reference\answers\r6.1-1.csv
+\data\reference\answers\r6.1-2.csv
+\data\reference\answers\r6.1-3.csv
+\data\reference\answers\r6.1-5.csv
+\data\reference\answers\r6.2-1.csv
+\data\reference\answers\r6.2-2.csv
+\data\reference\answers\r6.2-3.csv
+\data\reference\answers\r6.2-4.csv
+\data\reference\answers\r6.2-5.csv
+\data\reference\answers\readme.txt
+\data\reference\answers\scenarios.txt
+\data\reference\answers\r4.2-1\r4.2-1-AAM0658.csv
+\data\reference\answers\r4.2-1\r4.2-1-AJR0932.csv
+\data\reference\answers\r4.2-1\r4.2-1-BDV0168.csv
+\data\reference\answers\r4.2-1\r4.2-1-BIH0745.csv
+\data\reference\answers\r4.2-1\r4.2-1-BLS0678.csv
+\data\reference\answers\r4.2-1\r4.2-1-BTL0226.csv
+\data\reference\answers\r4.2-1\r4.2-1-CAH0936.csv
+\data\reference\answers\r4.2-1\r4.2-1-DCH0843.csv
+\data\reference\answers\r4.2-1\r4.2-1-EHB0824.csv
+\data\reference\answers\r4.2-1\r4.2-1-EHD0584.csv
+\data\reference\answers\r4.2-1\r4.2-1-FMG0527.csv
+\data\reference\answers\r4.2-1\r4.2-1-FTM0406.csv
+\data\reference\answers\r4.2-1\r4.2-1-GHL0460.csv
+\data\reference\answers\r4.2-1\r4.2-1-HJB0742.csv
+\data\reference\answers\r4.2-1\r4.2-1-JMB0308.csv
+\data\reference\answers\r4.2-1\r4.2-1-JRG0207.csv
+\data\reference\answers\r4.2-1\r4.2-1-KLH0596.csv
+\data\reference\answers\r4.2-1\r4.2-1-KPC0073.csv
+\data\reference\answers\r4.2-1\r4.2-1-LJR0523.csv
+\data\reference\answers\r4.2-1\r4.2-1-LQC0479.csv
+\data\reference\answers\r4.2-1\r4.2-1-MAR0955.csv
+\data\reference\answers\r4.2-1\r4.2-1-MAS0025.csv
+\data\reference\answers\r4.2-1\r4.2-1-MCF0600.csv
+\data\reference\answers\r4.2-1\r4.2-1-MYD0978.csv
+\data\reference\answers\r4.2-1\r4.2-1-PPF0435.csv
+\data\reference\answers\r4.2-1\r4.2-1-RAB0589.csv
+\data\reference\answers\r4.2-1\r4.2-1-RGG0064.csv
+\data\reference\answers\r4.2-1\r4.2-1-RKD0604.csv
+\data\reference\answers\r4.2-1\r4.2-1-TAP0551.csv
+\data\reference\answers\r4.2-1\r4.2-1-WDD0366.csv
+\data\reference\answers\r4.2-2\r4.2-2-AAF0535.csv
+\data\reference\answers\r4.2-2\r4.2-2-ABC0174.csv
+\data\reference\answers\r4.2-2\r4.2-2-AKR0057.csv
+\data\reference\answers\r4.2-2\r4.2-2-CCL0068.csv
+\data\reference\answers\r4.2-2\r4.2-2-CEJ0109.csv
+\data\reference\answers\r4.2-2\r4.2-2-CQW0652.csv
+\data\reference\answers\r4.2-2\r4.2-2-DIB0285.csv
+\data\reference\answers\r4.2-2\r4.2-2-DRR0162.csv
+\data\reference\answers\r4.2-2\r4.2-2-EDB0714.csv
+\data\reference\answers\r4.2-2\r4.2-2-EGD0132.csv
+\data\reference\answers\r4.2-2\r4.2-2-FSC0601.csv
+\data\reference\answers\r4.2-2\r4.2-2-HBO0413.csv
+\data\reference\answers\r4.2-2\r4.2-2-HXL0968.csv
+\data\reference\answers\r4.2-2\r4.2-2-IJM0776.csv
+\data\reference\answers\r4.2-2\r4.2-2-IKR0401.csv
+\data\reference\answers\r4.2-2\r4.2-2-IUB0565.csv
+\data\reference\answers\r4.2-2\r4.2-2-JJM0203.csv
+\data\reference\answers\r4.2-2\r4.2-2-KRL0501.csv
+\data\reference\answers\r4.2-2\r4.2-2-LCC0819.csv
+\data\reference\answers\r4.2-2\r4.2-2-MDH0580.csv
+\data\reference\answers\r4.2-2\r4.2-2-MOS0047.csv
+\data\reference\answers\r4.2-2\r4.2-2-NWT0098.csv
+\data\reference\answers\r4.2-2\r4.2-2-PNL0301.csv
+\data\reference\answers\r4.2-2\r4.2-2-PSF0133.csv
+\data\reference\answers\r4.2-2\r4.2-2-RAR0725.csv
+\data\reference\answers\r4.2-2\r4.2-2-RHL0992.csv
+\data\reference\answers\r4.2-2\r4.2-2-RMW0542.csv
+\data\reference\answers\r4.2-2\r4.2-2-TNM0961.csv
+\data\reference\answers\r4.2-2\r4.2-2-VSS0154.csv
+\data\reference\answers\r4.2-2\r4.2-2-XHW0498.csv
+\data\reference\answers\r4.2-3\r4.2-3-BBS0039.csv
+\data\reference\answers\r4.2-3\r4.2-3-BSS0369.csv
+\data\reference\answers\r4.2-3\r4.2-3-CCA0046.csv
+\data\reference\answers\r4.2-3\r4.2-3-CSC0217.csv
+\data\reference\answers\r4.2-3\r4.2-3-GTD0219.csv
+\data\reference\answers\r4.2-3\r4.2-3-JGT0221.csv
+\data\reference\answers\r4.2-3\r4.2-3-JLM0364.csv
+\data\reference\answers\r4.2-3\r4.2-3-JTM0223.csv
+\data\reference\answers\r4.2-3\r4.2-3-MPM0220.csv
+\data\reference\answers\r4.2-3\r4.2-3-MSO0222.csv
+\data\reference\answers\r5.2-1\r5.2-1-ALT1465.csv
+\data\reference\answers\r5.2-1\r5.2-1-ALW0764.csv
+\data\reference\answers\r5.2-1\r5.2-1-AYG1697.csv
+\data\reference\answers\r5.2-1\r5.2-1-DAS1320.csv
+\data\reference\answers\r5.2-1\r5.2-1-DNJ0740.csv
+\data\reference\answers\r5.2-1\r5.2-1-ELT1370.csv
+\data\reference\answers\r5.2-1\r5.2-1-EPG1196.csv
+\data\reference\answers\r5.2-1\r5.2-1-ETW0002.csv
+\data\reference\answers\r5.2-1\r5.2-1-FZG0389.csv
+\data\reference\answers\r5.2-1\r5.2-1-GFM1815.csv
+\data\reference\answers\r5.2-1\r5.2-1-IHC0561.csv
+\data\reference\answers\r5.2-1\r5.2-1-ISW0738.csv
+\data\reference\answers\r5.2-1\r5.2-1-JKB0287.csv
+\data\reference\answers\r5.2-1\r5.2-1-JUP1472.csv
+\data\reference\answers\r5.2-1\r5.2-1-KBC1390.csv
+\data\reference\answers\r5.2-1\r5.2-1-KEW0198.csv
+\data\reference\answers\r5.2-1\r5.2-1-MIB0203.csv
+\data\reference\answers\r5.2-1\r5.2-1-NIV1608.csv
+\data\reference\answers\r5.2-1\r5.2-1-PBC0077.csv
+\data\reference\answers\r5.2-1\r5.2-1-PTH0005.csv
+\data\reference\answers\r5.2-1\r5.2-1-REF1924.csv
+\data\reference\answers\r5.2-1\r5.2-1-SAF1942.csv
+\data\reference\answers\r5.2-1\r5.2-1-SLL0193.csv
+\data\reference\answers\r5.2-1\r5.2-1-TMC0934.csv
+\data\reference\answers\r5.2-1\r5.2-1-VAH1292.csv
+\data\reference\answers\r5.2-1\r5.2-1-WHB1247.csv
+\data\reference\answers\r5.2-1\r5.2-1-WSK1857.csv
+\data\reference\answers\r5.2-1\r5.2-1-WWW0701.csv
+\data\reference\answers\r5.2-1\r5.2-1-ZKP0542.csv
+\data\reference\answers\r5.2-2\r5.2-2-BYO1846.csv
+\data\reference\answers\r5.2-2\r5.2-2-CHP1711.csv
+\data\reference\answers\r5.2-2\r5.2-2-CIF1430.csv
+\data\reference\answers\r5.2-2\r5.2-2-CKP0630.csv
+\data\reference\answers\r5.2-2\r5.2-2-DCC1119.csv
+\data\reference\answers\r5.2-2\r5.2-2-GWG0497.csv
+\data\reference\answers\r5.2-2\r5.2-2-HIS1394.csv
+\data\reference\answers\r5.2-2\r5.2-2-HMS1658.csv
+\data\reference\answers\r5.2-2\r5.2-2-HSN0675.csv
+\data\reference\answers\r5.2-2\r5.2-2-HXP0976.csv
+\data\reference\answers\r5.2-2\r5.2-2-ICB1354.csv
+\data\reference\answers\r5.2-2\r5.2-2-ITA0159.csv
+\data\reference\answers\r5.2-2\r5.2-2-JAL0811.csv
+\data\reference\answers\r5.2-2\r5.2-2-KSS1005.csv
+\data\reference\answers\r5.2-2\r5.2-2-LVF1626.csv
+\data\reference\answers\r5.2-2\r5.2-2-MCP0611.csv
+\data\reference\answers\r5.2-2\r5.2-2-MDS0680.csv
+\data\reference\answers\r5.2-2\r5.2-2-MGB1235.csv
+\data\reference\answers\r5.2-2\r5.2-2-NAH1366.csv
+\data\reference\answers\r5.2-2\r5.2-2-OKM1092.csv
+\data\reference\answers\r5.2-2\r5.2-2-OSS1463.csv
+\data\reference\answers\r5.2-2\r5.2-2-RRS0056.csv
+\data\reference\answers\r5.2-2\r5.2-2-SIS0042.csv
+\data\reference\answers\r5.2-2\r5.2-2-SNK1280.csv
+\data\reference\answers\r5.2-2\r5.2-2-TMT0851.csv
+\data\reference\answers\r5.2-2\r5.2-2-TNB1616.csv
+\data\reference\answers\r5.2-2\r5.2-2-TRC1838.csv
+\data\reference\answers\r5.2-2\r5.2-2-VCF1602.csv
+\data\reference\answers\r5.2-2\r5.2-2-WDT1634.csv
+\data\reference\answers\r5.2-2\r5.2-2-ZIE0741.csv
+\data\reference\answers\r5.2-3\r5.2-3-ACA1126.csv
+\data\reference\answers\r5.2-3\r5.2-3-CRD0272.csv
+\data\reference\answers\r5.2-3\r5.2-3-CWW1120.csv
+\data\reference\answers\r5.2-3\r5.2-3-ELM1123.csv
+\data\reference\answers\r5.2-3\r5.2-3-GKW0043.csv
+\data\reference\answers\r5.2-3\r5.2-3-KCM0466.csv
+\data\reference\answers\r5.2-3\r5.2-3-LAH0463.csv
+\data\reference\answers\r5.2-3\r5.2-3-MPF0690.csv
+\data\reference\answers\r5.2-3\r5.2-3-VRP0267.csv
+\data\reference\answers\r5.2-3\r5.2-3-ZEH0685.csv
+\data\reference\answers\r5.2-4\r5.2-4-ACM1770.csv
+\data\reference\answers\r5.2-4\r5.2-4-AMC1883.csv
+\data\reference\answers\r5.2-4\r5.2-4-ASH0298.csv
+\data\reference\answers\r5.2-4\r5.2-4-ASH0458.csv
+\data\reference\answers\r5.2-4\r5.2-4-BDP0096.csv
+\data\reference\answers\r5.2-4\r5.2-4-CBW1826.csv
+\data\reference\answers\r5.2-4\r5.2-4-CGF1056.csv
+\data\reference\answers\r5.2-4\r5.2-4-CPD1525.csv
+\data\reference\answers\r5.2-4\r5.2-4-DIM0330.csv
+\data\reference\answers\r5.2-4\r5.2-4-DKG0161.csv
+\data\reference\answers\r5.2-4\r5.2-4-DQM0809.csv
+\data\reference\answers\r5.2-4\r5.2-4-GCD0194.csv
+\data\reference\answers\r5.2-4\r5.2-4-GMB0400.csv
+\data\reference\answers\r5.2-4\r5.2-4-HBP1076.csv
+\data\reference\answers\r5.2-4\r5.2-4-IRH1224.csv
+\data\reference\answers\r5.2-4\r5.2-4-JCC0016.csv
+\data\reference\answers\r5.2-4\r5.2-4-JIG1593.csv
+\data\reference\answers\r5.2-4\r5.2-4-JMM0613.csv
+\data\reference\answers\r5.2-4\r5.2-4-JNR1592.csv
+\data\reference\answers\r5.2-4\r5.2-4-KDC0996.csv
+\data\reference\answers\r5.2-4\r5.2-4-MJR0711.csv
+\data\reference\answers\r5.2-4\r5.2-4-MTP1582.csv
+\data\reference\answers\r5.2-4\r5.2-4-NKM1738.csv
+\data\reference\answers\r5.2-4\r5.2-4-NKN1405.csv
+\data\reference\answers\r5.2-4\r5.2-4-NZL1395.csv
+\data\reference\answers\r5.2-4\r5.2-4-OFS0030.csv
+\data\reference\answers\r5.2-4\r5.2-4-OHS0036.csv
+\data\reference\answers\r5.2-4\r5.2-4-RCG0584.csv
+\data\reference\answers\r5.2-4\r5.2-4-WCW1013.csv
+\data\reference\answers\r5.2-4\r5.2-4-WOS1834.csv
+\experiments\results\.gitkeep
+\experiments\results\ae_if_anomaly_scores.csv
+\experiments\results\ae_if_experiment_summary.json
+\experiments\results\ae_if_fair_anomaly_scores.csv
+\experiments\results\ae_if_fair_comparison.csv
+\experiments\results\ae_if_fair_experiment_summary.json
+\experiments\results\anomaly_scores.csv
+\experiments\results\baseline_comparison.csv
+\experiments\results\cert_r42_scenario_overlap.csv
+\experiments\results\drift_and_recalibration_log.csv
+\experiments\results\drift_triggered_anomaly_scores.csv
+\experiments\results\drift_triggered_batch_log.csv
+\experiments\results\drift_triggered_comparison.csv
+\experiments\results\drift_triggered_summary.json
+\experiments\results\experiment_summary.json
+\experiments\results\historical_drift_calibration.csv
+\experiments\results\ranking_stability.csv
+\experiments\results\rea_risk_level_summary.csv
+\experiments\results\rea_row_scores.csv
+\experiments\results\rea_sensitivity.csv
+\experiments\results\rea_sensitivity_rows.csv
+\experiments\results\scenario_window_evaluation.csv
+\experiments\results\scenario_window_model_comparison.csv
+\experiments\results\scenario_window_summary.csv
+\experiments\results\scored_user_days.csv
+\experiments\results\shap_directional_alignment_rows.csv
+\experiments\results\shap_directional_alignment_summary.csv
+\experiments\results\shap_explanations.csv
+\experiments\results\shap_feature_importance.csv
+\experiments\results\user_day_features.csv
+\experiments\results\backup_before_leakage_fix\anomaly_scores.csv
+\experiments\results\backup_before_leakage_fix\baseline_comparison.csv
+\experiments\results\backup_before_leakage_fix\drift_and_recalibration_log.csv
+\experiments\results\backup_before_leakage_fix\experiment_summary.json
+\experiments\results\backup_before_leakage_fix\ranking_stability.csv
+\src\audit_dataset.py
+\src\calibrate_drift.py
+\src\calibration.py
+\src\data_loader.py
+\src\diagnose_rea.py
+\src\drift.py
+\src\evaluation.py
+\src\explainability.py
+\src\feature_extraction.py
+\src\inspect_dataset.py
+\src\models.py
+\src\rea.py
+\src\run_cert_ae_if_experiment.py
+\src\run_cert_experiment.py
+\src\run_drift_triggered_experiment.py
+\src\run_experiment.py
+\src\run_rea_experiment.py
+\src\run_scenario_evaluation.py
+\src\run_shap_direction_analysis.py
+\src\run_shap_experiment.py
+\src\test_drift.py
+\src\test_explainability.py
+\src\test_rea_metric.py
+\src\__init__.py
+
+===== SOURCE CODE AND CONFIG =====
+
+===== FILE: \README.md =====
+# Adaptive Riskâ€“Explanation Alignment for Insider-Threat Anomaly Screening
+
+Research starter implementation for the capstone abstract. This repository implements a **reproducible baseline scaffold**, not a finished or validated research result.
+
+## What is included
+
+- User-day feature table loading and chronological splitting
+- Autoencoder and Isolation Forest anomaly scores
+- Percentile calibration and mean late fusion
+- Drift monitoring using a simple population-shift statistic
+- Drift-aware recalibration and adaptive risk boundaries
+- SHAP integration when installed; safe fallback to reconstruction-error contributions
+- A proposed, explicitly provisional Riskâ€“Explanation Alignment (REA) metric
+- Evaluation helpers and a Streamlit dashboard
+- Synthetic data generator so you can test the pipeline before preparing CERT R4.2
+
+## Important research cautions
+
+1. **CERT R4.2 raw logs are not included.** Download the dataset from its official source/authorized distribution and follow its terms. This starter expects a processed user-day CSV.
+2. Raw CERT event schemas require careful preprocessing. The included `src/feature_extraction.py` is a generic template; adapt it to the exact files and column names you have.
+3. The REA score here is a **candidate operationalization for experimentation**, not an established or validated metric. Define and validate it in your paper before making claims.
+4. Do not use insider-threat labels for training, calibration, threshold selection, drift detection, or alert generation. Use labels only for post-hoc evaluation.
+5. Do not report invented metrics. Run experiments and record the actual outputs.
+6. The included simple drift statistic and adaptive rules are baselines. Compare against fixed calibration and fixed thresholds using chronological evaluation.
+
+## Setup (Windows PowerShell / VS Code)
+
+```powershell
+py -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+```
+
+If PowerShell blocks activation for this terminal only:
+```powershell
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+.\.venv\Scripts\Activate.ps1
+```
+
+## Quick smoke test (synthetic data)
+
+```powershell
+python -m src.run_experiment --synthetic
+```
+
+This creates synthetic user-day features, fits the baseline, runs a chronological evaluation, and writes outputs under `experiments/results/`. Synthetic results are only for checking that the code runs; **they are not research evidence**.
+
+## Run on a prepared CERT user-day feature CSV
+
+The CSV should have one row per user per day, metadata columns `user_id` and `date`, numeric feature columns, and optionally a `label` column used only for post-hoc evaluation.
+
+```powershell
+python -m src.run_experiment --input data/processed/user_day_features.csv
+```
+
+Example schema:
+
+| user_id | date | logon_count | file_count | email_count | distinct_pc_count | label |
+|---|---|---:|---:|---:|---:|---:|
+| user_01 | 2020-01-01 | 5 | 2 | 3 | 1 | 0 |
+
+`label` is optional and is excluded from model inputs. Check that dates parse correctly and that all numeric features are derived only from the event logs available for that user-day.
+
+## Dashboard
+
+```powershell
+streamlit run dashboard/app.py
+```
+
+The dashboard loads `experiments/results/scored_user_days.csv` if it exists. Run an experiment first.
+
+## Project layout
+
+```text
+data/
+  raw/                 # put authorized CERT files here; not included
+  processed/           # prepared user-day feature CSV goes here
+src/
+  data_loader.py
+  feature_extraction.py
+  models.py
+  calibration.py
+  drift.py
+  rea.py
+  evaluation.py
+  run_experiment.py
+dashboard/app.py
+experiments/results/
+```
+
+## Recommended experiment matrix
+
+1. Fixed baseline: fixed reference percentile calibration + fixed risk threshold.
+2. Adaptive calibration only: rolling/reference-window score recalibration.
+3. Adaptive calibration + adaptive risk boundary.
+4. Full proposed system + REA monitoring.
+
+Use chronological splits and report precision, recall, F1, false-positive rate, ranking stability, alert-rate changes, REA behavior, and runtime where appropriate. Clearly document how the drift window, minimum sample count, quantiles, and threshold-update rate were selected.
+
+===== FILE: \requirements.txt =====
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.3
+matplotlib>=3.7
+joblib>=1.3
+streamlit>=1.30
+shap>=0.44
+tensorflow>=2.15
+
+===== FILE: \dashboard\app.py =====
+
+from pathlib import Path
+import json
+import pandas as pd
+import streamlit as st
+
+ROOT = Path(__file__).resolve().parents[1]
+RESULTS = ROOT / "experiments" / "results"
+
+st.set_page_config(page_title="Insider Threat Research Dashboard", layout="wide")
+st.title("Adaptive Riskâ€“Explanation Alignment")
+st.caption("Research prototype â€” anomaly scores are not proof of malicious intent.")
+
+csv_path = RESULTS / "scored_user_days.csv"
+summary_path = RESULTS / "experiment_summary.json"
+if not csv_path.exists():
+    st.warning("No experiment output found. Run `python -m src.run_experiment --synthetic` or use a prepared feature CSV first.")
+    st.stop()
+
+df = pd.read_csv(csv_path, parse_dates=["date"])
+left, right = st.columns(2)
+with left:
+    st.metric("Scored user-days", f"{len(df):,}")
+with right:
+    alert_col = "fixed_threshold_alert"
+    st.metric("Flagged user-days", f"{int(df[alert_col].sum()):,}" if alert_col in df else "N/A")
+
+st.subheader("Fused anomaly score over time")
+if "fused_score" in df:
+    daily = df.groupby("date", as_index=False)["fused_score"].max()
+    st.line_chart(daily.set_index("date"))
+
+st.subheader("Highest-scoring user-days")
+display_cols = [c for c in ["user_id", "date", "fused_score", "ae_percentile", "if_percentile", "fixed_threshold_alert", "drift_score_exploratory"] if c in df]
+st.dataframe(df.sort_values("fused_score", ascending=False)[display_cols].head(100), use_container_width=True)
+
+if summary_path.exists():
+    with open(summary_path, encoding="utf-8") as f:
+        summary = json.load(f)
+    st.subheader("Experiment configuration / summary")
+    st.json(summary)
+
+===== FILE: \data\processed\README.txt =====
+Place your prepared one-row-per-user-per-day numeric feature table here.
+
+===== FILE: \data\raw\README.txt =====
+Place authorized CERT R4.2 raw files here. Dataset is not included in this starter ZIP.
+
+===== FILE: \data\reference\answers\license.txt =====
+Upon downloading, accessing or using these test data files produced by the ExactData Dynamic Data Generator (DDG) tool, you are formally confirming your agreement to the following End User Agreement.
+
+End User Agreement:
+All Test Data Files contained within Copyright © 2011 ExactData, LLC All Rights Reserved
+
+All Test Data Files are provided pursuant to Software Engineering Institute agreement #12-00121-EXP-000 between Carnegie Mellon University and ExactData, LLC. 
+
+Applicable FARS/DFARS Restrictions Apply to Government Use.
+
+U.S. Government Rights
+  U.S. government rights to use, modify, reproduce, release, perform, display, or disclose these technical data and/or computer data bases and/or computer software and/or computer software documentation are subject to the limited rights restrictions of DFARS 252.227-7015(b)(2) (November 1995) and/or subject to the restrictions of DFARS 227.7202-1(a) (June 1995) and DFARS 227.7202-3(a) (June 1995), as applicable, for U.S. Department of Defense procurements and the limited rights restrictions of FAR 52.227-14 (December 2007) and/or subject to the restricted rights provisions of FAR 52.227-14 (December 2007) and FAR 52.227-19 (December 2007), as applicable, and any applicable agency FAR Supplements, for non-Department of Defense Federal procurements.
+
+Grant of Rights Restrictions
+  (a)  Except as provided below, the End User is prohibited from publishing, distributing via the Internet or other public computer based information system, creating derivative works (including translating), transferring, selling, leasing, licensing or otherwise making available to any unauthorized party the Licensed Products, or a copy or portion of Licensed Products.
+  (b)  End User must ensure that anyone with authorized access to the Licensed Products will comply with the provisions of the End User Agreement.
+  (c) Notwithstanding the foregoing, End User is permitted to create derivative works that are based on use of the Licensed Products, including but not limited to reports and research papers, provided such derivative works only incorporate the Licensed Products to the minimal extent necessary to describe the performance of the systems tested.  To the maximum extent practicable, End User shall refer to the general qualities of the data rather than reproduce the actual Licensed Products.  If End User must reproduce portions of the Licensed Products,  the following copyright notice shall accompany such use: “Copyright © 2011 ExactData, LLC, All Rights Reserved.”
+
+Back Up Rights
+  (a)  End User may only make copies of the Licensed Product for back up or archival purposes.
+  (b)  All notices of proprietary rights, including trademark and copyright notices, must appear on all permitted back up or archival copies made.
+
+Miscellaneous
+  (a)  The End User will limit, to the extent possible under the applicable laws, the warranties and liability for Content as contained in the Licensed Products, that Content as contained in the Licensed Products is provided “as is” without any liability to ExactData, and that ExactData's sole responsibility is to make available the data; and that ExactData disclaims any liability for any consequences due to use, misuse, or interpretation of information contained or not contained in Content.
+  (b)  The End User Agreement will terminate in the event of default.
+  (c) The End User Agreement will require a license fee or other consideration. 
+  (d)  The End User Agreement in the event a provision is determined to violate any law or is unenforceable the remainder of the End User Agreement will remain in full force and effect.
+
+Questions regarding the ExactData Dynamic Data Generator (DDG) tool and Test Data Files may be directed to:
+  E. Todd Johnsson, COO
+  ExactData, LLC
+  200 Canal View Boulevard, Rochester, NY 14623
+  todd.johnsson@exactdata.net
+  Phone:  585-239-6059
+
+===== FILE: \data\reference\answers\readme.txt =====
+The insiders.csv file is the master file of true positives. It gives
+the dataset/release, the number of the red team scenario, the filename
+of the file containing the incident observables, the username, and
+start and end times.
+
+There is one detailed observables file per incident. These files are
+*not* proper CSV because the rows are variable-length. The data types
+are interleaved in chronological order with an additional first column
+indicating the data type of the current row.
+
+Most datasets had one instance of each scenario, for the scenarios
+that existed at the time that dataset was created. Dataset 4.2 was a
+"dense needle" dataset and had many instances of each scenario. Those
+instances are collected in separate subdirectories.
+
+Brief descriptions of the red team scenarios can be found in scenarios.txt.
+
+===== FILE: \data\reference\answers\scenarios.txt =====
+Brief Scenario Descriptions
+
+1. User who did not previously use removable drives or work after
+hours begins logging in after hours, using a removable drive, and
+uploading data to wikileaks.org. Leaves the organization shortly
+thereafter.
+
+2. User begins surfing job websites and soliciting employment from a
+competitor. Before leaving the company, they use a thumb drive (at
+markedly higher rates than their previous activity) to steal data.
+
+3. System administrator becomes disgruntled. Downloads a keylogger and
+uses a thumb drive to transfer it to his supervisor's machine. The
+next day, he uses the collected keylogs to log in as his supervisor
+and send out an alarming mass email, causing panic in the
+organization. He leaves the organization immediately.
+
+4. A user logs into another user's machine and searches for
+interesting files, emailing to their home email. This behavior occurs
+more and more frequently over a 3 month period.
+
+5. A member of a group decimated by layoffs uploads documents to
+Dropbox, planning to use them for personal gain.
+
+===== FILE: \experiments\results\ae_if_experiment_summary.json =====
+{
+  "dataset": "feature_matrix_v1.parquet",
+  "train_rows": 239854,
+  "test_rows": 90598,
+  "feature_count": 15,
+  "features": [
+    "total_logon_activity",
+    "after_hours_activity",
+    "after_hours_ratio",
+    "http_activity_count",
+    "total_emails",
+    "avg_sentiment",
+    "file_activity_count",
+    "usb_activity_count",
+    "sentiment_negative_flag",
+    "sentiment_strong_negative_flag",
+    "weekday",
+    "is_weekend",
+    "login_hour_mean",
+    "login_hour_std",
+    "login_hour_range_p90_p10"
+  ],
+  "train_end": "2010-12-17 00:00:00",
+  "test_start": "2010-12-18 00:00:00",
+  "models": [
+    "Isolation Forest",
+    "Autoencoder",
+    "Calibrated-score mean fusion"
+  ],
+  "autoencoder_epochs": 10,
+  "autoencoder_batch_size": 512,
+  "random_seed": 42,
+  "alert_quantile": 0.98,
+  "training_threshold": 0.9630147506399727,
+  "combined_alert_count": 1540,
+  "combined_alert_rate": 0.016998167729971963,
+  "ground_truth_available_in_feature_matrix": false,
+  "interpretation": "Unsupervised anomaly-ranking experiment. Alert rates are not precision, recall, or proof of insider detection."
+}
+
+===== FILE: \experiments\results\ae_if_fair_experiment_summary.json =====
+{
+  "dataset": "feature_matrix_v1.parquet",
+  "train_rows": 239854,
+  "test_rows": 90598,
+  "feature_count": 15,
+  "features": [
+    "total_logon_activity",
+    "after_hours_activity",
+    "after_hours_ratio",
+    "http_activity_count",
+    "total_emails",
+    "avg_sentiment",
+    "file_activity_count",
+    "usb_activity_count",
+    "sentiment_negative_flag",
+    "sentiment_strong_negative_flag",
+    "weekday",
+    "is_weekend",
+    "login_hour_mean",
+    "login_hour_std",
+    "login_hour_range_p90_p10"
+  ],
+  "train_end": "2010-12-17 00:00:00",
+  "test_start": "2010-12-18 00:00:00",
+  "split_by_unique_dates": true,
+  "autoencoder_epochs": 10,
+  "autoencoder_batch_size": 512,
+  "random_seed": 42,
+  "alert_quantile": 0.98,
+  "training_derived_thresholds": {
+    "isolation_forest": 0.9800000833840586,
+    "autoencoder": 0.9800000833840586,
+    "combined": 0.9630147506399727
+  },
+  "models": [
+    "Isolation Forest",
+    "Autoencoder",
+    "Combined model"
+  ],
+  "ground_truth_available_in_feature_matrix": false,
+  "interpretation": "Thresholds are derived from training scores only. Alert rates describe flagged records, not detection accuracy. Ground-truth evaluation is needed to estimate precision, recall, and F1."
+}
+
+===== FILE: \experiments\results\drift_triggered_summary.json =====
+{
+  "dataset": "feature_matrix_v1.parquet",
+  "model": "IsolationForest",
+  "train_rows": 239854,
+  "test_rows": 90598,
+  "train_end_date": "2010-12-17 00:00:00",
+  "test_start_date": "2010-12-18 00:00:00",
+  "feature_count": 15,
+  "quantile": 0.98,
+  "batch_days": 7,
+  "reference_days": 56,
+  "drift_limit": 0.023748,
+  "drift_batches_detected": 10,
+  "test_batches": 22,
+  "comparison": [
+    {
+      "method": "fixed_baseline",
+      "rows": 90598,
+      "alert_count": 1576,
+      "alert_rate": 0.01739552749508819,
+      "ground_truth_labels_available": false,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    {
+      "method": "continuous_adaptive",
+      "rows": 90598,
+      "alert_count": 2056,
+      "alert_rate": 0.022693657696637896,
+      "ground_truth_labels_available": false,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    {
+      "method": "drift_triggered",
+      "rows": 90598,
+      "alert_count": 1795,
+      "alert_rate": 0.019812799399545243,
+      "ground_truth_labels_available": false,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    }
+  ],
+  "limitations": [
+    "No reliable user-day ground-truth labels used.",
+    "Alert rates do not establish detection accuracy.",
+    "Drift cutoff is provisional.",
+    "The drift score is an exploratory standardized mean-shift measure.",
+    "Drift-triggered adaptation selects the prior adaptive raw-score threshold during detected drift.",
+    "Feature provenance and temporal leakage require further verification.",
+    "This experiment does not implement explanation alignment or an REA metric."
+  ]
+}
+
+===== FILE: \experiments\results\experiment_summary.json =====
+{
+  "dataset": "feature_matrix_v1.parquet",
+  "dataset_type": "CERT R4.2-derived feature matrix; no ground-truth labels found",
+  "rows_total": 330452,
+  "users": 1000,
+  "train_rows": 239854,
+  "test_rows": 90598,
+  "train_end_date": "2010-12-17 00:00:00",
+  "test_start_date": "2010-12-18 00:00:00",
+  "feature_count": 15,
+  "model": "IsolationForest",
+  "quantile": 0.98,
+  "batch_days": 7,
+  "reference_days": 56,
+  "provisional_drift_limit": 0.023748,
+  "drift_batches_detected": 4,
+  "test_batches_processed": 22,
+  "fixed_threshold": 0.1351045934784268,
+  "score_reference_policy": "Previous 56 calendar days; updated after every batch",
+  "methods": [
+    {
+      "method": "fixed_baseline",
+      "rows": 90598,
+      "alert_count": 1576,
+      "alert_rate": 0.01739552749508819,
+      "ground_truth_labels_available": false,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    {
+      "method": "recalibration_only",
+      "rows": 90598,
+      "alert_count": 1827,
+      "alert_rate": 0.020166008079648558,
+      "ground_truth_labels_available": false,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    {
+      "method": "adaptive_threshold",
+      "rows": 90598,
+      "alert_count": 2056,
+      "alert_rate": 0.022693657696637896,
+      "ground_truth_labels_available": false,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    {
+      "method": "full_proposed",
+      "rows": 90598,
+      "alert_count": 2055,
+      "alert_rate": 0.022682619925384666,
+      "ground_truth_labels_available": false,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    }
+  ],
+  "limitations": [
+    "No ground-truth labels were found in the inspected dataset.",
+    "Alert rates are not precision, recall, F1, or accuracy.",
+    "The drift cutoff is provisional and requires sensitivity analysis.",
+    "The drift score is an exploratory feature mean-shift measure.",
+    "Feature and score references use preceding calendar days only.",
+    "Current-batch observations are added to history only after scoring.",
+    "Derived rolling features require provenance checks for temporal leakage.",
+    "This stage uses Isolation Forest only, not the full AE+IF system.",
+    "SHAP explanations and the REA score are not implemented yet.",
+    "The four alerting methods need further methodological validation."
+  ]
+}
+
+===== FILE: \experiments\results\backup_before_leakage_fix\experiment_summary.json =====
+{
+  "dataset": "feature_matrix_v1.parquet",
+  "dataset_type": "CERT R4.2-derived feature matrix; no ground-truth labels found",
+  "rows_total": 330452,
+  "users": 1000,
+  "train_rows": 239854,
+  "test_rows": 90598,
+  "train_end_date": "2010-12-17 00:00:00",
+  "test_start_date": "2010-12-18 00:00:00",
+  "feature_count": 23,
+  "model": "IsolationForest",
+  "quantile": 0.98,
+  "batch_days": 7,
+  "reference_days": 56,
+  "provisional_drift_limit": 0.023748,
+  "drift_batches_detected": 3,
+  "test_batches_processed": 22,
+  "fixed_threshold": 0.08244201158696919,
+  "score_reference_policy": "Previous 56 calendar days; updated after every batch",
+  "methods": [
+    {
+      "method": "fixed_baseline",
+      "rows": 90598,
+      "alert_count": 1529,
+      "alert_rate": 0.01687675224618645,
+      "ground_truth_labels_available": false,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    {
+      "method": "recalibration_only",
+      "rows": 90598,
+      "alert_count": 1809,
+      "alert_rate": 0.019967328197090444,
+      "ground_truth_labels_available": false,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    {
+      "method": "adaptive_threshold",
+      "rows": 90598,
+      "alert_count": 2020,
+      "alert_rate": 0.02229629793152167,
+      "ground_truth_labels_available": false,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    {
+      "method": "full_proposed",
+      "rows": 90598,
+      "alert_count": 2019,
+      "alert_rate": 0.02228526016026844,
+      "ground_truth_labels_available": false,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    }
+  ],
+  "limitations": [
+    "No ground-truth labels were found in the inspected dataset.",
+    "Alert rates are not precision, recall, F1, or accuracy.",
+    "The drift cutoff is provisional and requires sensitivity analysis.",
+    "The drift score is an exploratory feature mean-shift measure.",
+    "Feature and score references use preceding calendar days only.",
+    "Current-batch observations are added to history only after scoring.",
+    "Derived rolling features require provenance checks for temporal leakage.",
+    "This stage uses Isolation Forest only, not the full AE+IF system.",
+    "SHAP explanations and the REA score are not implemented yet.",
+    "The four alerting methods need further methodological validation."
+  ]
+}
+
+===== FILE: \src\audit_dataset.py =====
+
+from pathlib import Path
+import pandas as pd
+
+folder = Path("data/processed")
+
+files = [
+    "feature_matrix_v1.parquet",
+    "master_behavioral_matrix.parquet",
+]
+
+datasets = {}
+
+for filename in files:
+    df = pd.read_parquet(folder / filename)
+    df["day"] = pd.to_datetime(df["day"], errors="coerce")
+    datasets[filename] = df
+
+    print("\n" + "=" * 60)
+    print("DATASET:", filename)
+    print("Rows:", len(df))
+    print("Unique users:", df["user"].nunique())
+    print("Date range:", df["day"].min(), "to", df["day"].max())
+    print("Invalid dates:", df["day"].isna().sum())
+    print("Duplicate user-day records:",
+          df.duplicated(["user", "day"]).sum())
+    print("Label-like columns:",
+          [c for c in df.columns
+           if any(word in c.lower() for word in
+                  ["label", "ground_truth", "malicious",
+                   "insider", "scenario", "truth"])])
+
+a, b = datasets.values()
+
+print("\n" + "=" * 60)
+print("COMPARISON")
+print("Same row count:", len(a) == len(b))
+print("Same user-day keys:",
+      set(zip(a["user"], a["day"])) ==
+      set(zip(b["user"], b["day"])))
+
+common = [
+    c for c in b.columns
+    if c in a.columns and c not in ["user", "day"]
+]
+
+print("\nCommon feature columns:", len(common))
+print("Common columns with differing values:")
+for col in common:
+    x = a.set_index(["user", "day"])[col].sort_index()
+    y = b.set_index(["user", "day"])[col].sort_index()
+    if x.index.equals(y.index) and not x.equals(y):
+        print(" -", col)
+
+===== FILE: \src\calibrate_drift.py =====
+
+import numpy as np
+import pandas as pd
+
+from src.data_loader import load_user_day_data
+from src.drift import population_shift_score
+
+DATA = "data/processed/feature_matrix_v1.parquet"
+
+BATCH_DAYS = 7
+REFERENCE_DAYS = 56
+
+df, features = load_user_day_data(DATA)
+df = df.sort_values(["date", "user_id"]).reset_index(drop=True)
+
+unique_dates = pd.Series(df["date"].drop_duplicates().sort_values())
+cut = int(len(unique_dates) * 0.70)
+train_end = unique_dates.iloc[cut - 1]
+
+train = df[df["date"] <= train_end].copy()
+
+print("Training start:", train["date"].min())
+print("Training end:", train["date"].max())
+print("Training rows:", len(train))
+print("Training dates:", train["date"].nunique())
+
+# Standardize numeric features using training data only.
+X = train[features].to_numpy(dtype=float)
+mean = np.nanmean(X, axis=0)
+std = np.nanstd(X, axis=0)
+std[~np.isfinite(std) | (std < 1e-8)] = 1.0
+X = (X - mean) / std
+
+train_scaled = train[["date", "user_id"]].copy()
+train_scaled[features] = X
+
+dates = pd.Series(train_scaled["date"].drop_duplicates().sort_values())
+drift_scores = []
+
+# Simulate historical monitoring:
+# each candidate batch is compared only with preceding training dates.
+for i in range(REFERENCE_DAYS, len(dates) - BATCH_DAYS + 1, BATCH_DAYS):
+    ref_dates = set(dates.iloc[i - REFERENCE_DAYS:i])
+    batch_dates = set(dates.iloc[i:i + BATCH_DAYS])
+
+    ref = train_scaled[train_scaled["date"].isin(ref_dates)][features]
+    current = train_scaled[train_scaled["date"].isin(batch_dates)][features]
+
+    score = population_shift_score(ref, current)
+
+    drift_scores.append({
+        "batch_start": min(batch_dates),
+        "batch_end": max(batch_dates),
+        "drift_score": score,
+    })
+
+result = pd.DataFrame(drift_scores)
+
+if result.empty:
+    raise RuntimeError("Not enough historical dates to calibrate drift.")
+
+print("\nHistorical drift-score distribution:")
+print(result["drift_score"].describe(percentiles=[.90, .95, .99]))
+
+print("\nCandidate thresholds from training history:")
+for q in [0.90, 0.95, 0.99]:
+    print(f"q={q:.2f}: {result['drift_score'].quantile(q):.6f}")
+
+out = "experiments/results/historical_drift_calibration.csv"
+result.to_csv(out, index=False)
+print("\nSaved:", out)
+
+===== FILE: \src\calibration.py =====
+import numpy as np
+
+class PercentileCalibrator:
+    """Maps raw scores to [0,1] using an empirical reference score distribution."""
+    def __init__(self):
+        self.reference_scores = None
+
+    def fit(self, scores):
+        scores = np.asarray(scores, dtype=float)
+        self.reference_scores = np.sort(scores[np.isfinite(scores)])
+        if len(self.reference_scores) == 0:
+            raise ValueError("Cannot calibrate without finite reference scores.")
+        return self
+
+    def transform(self, scores):
+        if self.reference_scores is None:
+            raise RuntimeError("Call fit before transform.")
+        scores = np.asarray(scores, dtype=float)
+        ranks = np.searchsorted(self.reference_scores, scores, side="right")
+        return ranks / max(1, len(self.reference_scores))
+
+def late_fusion(*calibrated_score_arrays):
+    if not calibrated_score_arrays:
+        raise ValueError("At least one calibrated score array is required.")
+    return np.mean(np.vstack(calibrated_score_arrays), axis=0)
+
+===== FILE: \src\data_loader.py =====
+
+from pathlib import Path
+import pandas as pd
+
+METADATA_COLUMNS = {
+    "user", "user_id",
+    "day", "date",
+    "label", "is_insider", "scenario",
+    "ground_truth", "malicious", "insider",
+}
+
+# Exclude static personality scores from the primary behavioral model.
+# They can be evaluated separately in a later ablation experiment.
+EXCLUDED_FEATURES = {
+    "O", "C", "E", "A", "N",
+    "total_logon_activity_z_user",
+    "http_activity_count_z_user",
+    "total_emails_z_user",
+    "file_activity_count_z_user",
+    "usb_activity_count_z_user",
+"sentiment_z_user",
+"logon_7d_mean",
+"sentiment_30d_std",
+}
+
+
+def load_user_day_data(path: str):
+    """Load CSV or Parquet user-day data and return frame + numeric features."""
+    path = Path(path)
+
+    if not path.exists():
+        raise FileNotFoundError(f"Dataset not found: {path}")
+
+    if path.suffix.lower() in {".parquet", ".pq"}:
+        frame = pd.read_parquet(path)
+    elif path.suffix.lower() == ".csv":
+        frame = pd.read_csv(path)
+    else:
+        raise ValueError("Supported formats are CSV and Parquet.")
+
+    # Normalize dataset-specific column names.
+    rename = {}
+    if "user" in frame.columns and "user_id" not in frame.columns:
+        rename["user"] = "user_id"
+    if "day" in frame.columns and "date" not in frame.columns:
+        rename["day"] = "date"
+
+    frame = frame.rename(columns=rename)
+
+    required = {"user_id", "date"}
+    missing = required - set(frame.columns)
+    if missing:
+        raise ValueError(
+            f"Missing required columns: {sorted(missing)}. "
+            f"Available columns: {frame.columns.tolist()}"
+        )
+
+    frame["date"] = pd.to_datetime(frame["date"], errors="coerce")
+    if frame["date"].isna().any():
+        raise ValueError("Invalid dates found in the dataset.")
+
+    frame = frame.sort_values(
+        ["date", "user_id"]
+    ).reset_index(drop=True)
+
+    # Never use known label fields as model inputs.
+    label_names = {
+        c for c in frame.columns
+        if any(term in c.lower() for term in [
+            "label", "ground_truth", "is_insider",
+            "malicious", "insider", "scenario"
+        ])
+    }
+
+    excluded = METADATA_COLUMNS | label_names | EXCLUDED_FEATURES
+
+    feature_cols = [
+        c for c in frame.columns
+        if c not in excluded
+        and pd.api.types.is_numeric_dtype(frame[c])
+    ]
+
+    if not feature_cols:
+        raise ValueError("No numeric behavioral features were found.")
+
+    # Handle non-finite and missing numeric feature values.
+    frame[feature_cols] = (
+        frame[feature_cols]
+        .replace([float("inf"), float("-inf")], float("nan"))
+        .fillna(0)
+    )
+
+    print(f"Loaded dataset: {path.name}")
+    print(f"Rows: {len(frame):,}")
+    print(f"Users: {frame['user_id'].nunique():,}")
+    print(f"Date range: {frame['date'].min()} to {frame['date'].max()}")
+    print(f"Numeric model features: {len(feature_cols)}")
+    print(f"Excluded label columns: {sorted(label_names)}")
+
+    return frame, feature_cols
+
+
+def load_user_day_csv(path: str):
+    """Backward-compatible wrapper for existing CSV experiments."""
+    if Path(path).suffix.lower() != ".csv":
+        raise ValueError("load_user_day_csv expects a CSV file.")
+    return load_user_day_data(path)
+
+
+def chronological_split(
+    frame: pd.DataFrame,
+    train_fraction: float = 0.7,
+):
+    """Split by unique dates, never by randomly shuffled rows."""
+    if not 0.5 <= train_fraction < 1.0:
+        raise ValueError("train_fraction must be >= 0.5 and < 1.0.")
+
+    dates = sorted(frame["date"].dropna().unique())
+
+    if len(dates) < 3:
+        raise ValueError("At least three unique dates are required.")
+
+    cut = max(
+        1,
+        min(len(dates) - 1, int(len(dates) * train_fraction)),
+    )
+
+    train_dates = set(dates[:cut])
+
+    train = frame[frame["date"].isin(train_dates)].copy()
+    test = frame[~frame["date"].isin(train_dates)].copy()
+
+    assert train["date"].max() < test["date"].min()
+
+    return train, test
+
+===== FILE: \src\diagnose_rea.py =====
+
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+
+
+ROOT = Path(__file__).resolve().parents[1]
+INPUT = ROOT / "experiments" / "results" / "shap_explanations.csv"
+
+TOP_K_VALUES = [1, 3, 5]
+CUTOFFS = [0.5, 1.0, 1.5, 2.0]
+
+
+def main():
+    if not INPUT.exists():
+        raise FileNotFoundError(f"SHAP file not found: {INPUT}")
+
+    df = pd.read_csv(INPUT)
+
+    required = {
+        "sample_index",
+        "feature",
+        "feature_value_scaled",
+        "shap_value",
+    }
+
+    missing = required - set(df.columns)
+    if missing:
+        raise ValueError(f"Missing columns: {sorted(missing)}")
+
+    if df[["feature_value_scaled", "shap_value"]].isna().any().any():
+        raise ValueError("Missing values found in SHAP data.")
+
+    print("Explained samples:", df["sample_index"].nunique())
+    print("Features per sample:")
+    print(df.groupby("sample_index").size().value_counts().to_string())
+
+    print("\nAbsolute scaled feature-value distribution:")
+    print(
+        df["feature_value_scaled"]
+        .abs()
+        .describe(percentiles=[0.5, 0.75, 0.9, 0.95])
+        .round(4)
+        .to_string()
+    )
+
+    results = []
+
+    for sample_id, group in df.groupby("sample_index"):
+        group = group.copy()
+        group["importance"] = group["shap_value"].abs()
+        group = group.sort_values("importance", ascending=False)
+
+        for k in TOP_K_VALUES:
+            top = group.head(min(k, len(group)))
+            mass = top["importance"].sum()
+
+            for cutoff in CUTOFFS:
+                if mass <= 1e-8:
+                    score = 0.0
+                else:
+                    unusual = top["feature_value_scaled"].abs() >= cutoff
+                    score = (
+                        top.loc[unusual, "importance"].sum() / mass
+                    )
+
+                results.append({
+                    "sample_index": sample_id,
+                    "top_k": k,
+                    "cutoff": cutoff,
+                    "rea_score": score,
+                })
+
+    detail = pd.DataFrame(results)
+
+    summary = (
+        detail.groupby(["top_k", "cutoff"])["rea_score"]
+        .agg(["mean", "median", "min", "max"])
+        .reset_index()
+        .round(4)
+    )
+
+    output = ROOT / "experiments" / "results" / "rea_sensitivity.csv"
+    detail.to_csv(
+        ROOT / "experiments" / "results" / "rea_sensitivity_rows.csv",
+        index=False,
+    )
+    summary.to_csv(output, index=False)
+
+    print("\nREA sensitivity analysis:")
+    print(summary.to_string(index=False))
+    print("\nSaved summary:", output)
+    print(
+        "\nInterpretation: this is a sensitivity analysis of a provisional "
+        "metric, not proof that the explanations are correct."
+    )
+
+
+if __name__ == "__main__":
+    main()
+
+===== FILE: \src\drift.py =====
+
+import numpy as np
+import pandas as pd
+
+
+def population_shift_score(
+    reference: pd.DataFrame,
+    current: pd.DataFrame,
+) -> float:
+    """Exploratory standardized mean shift across numeric features."""
+    cols = [
+        c for c in reference.columns
+        if c in current.columns
+        and pd.api.types.is_numeric_dtype(reference[c])
+        and pd.api.types.is_numeric_dtype(current[c])
+    ]
+
+    if not cols or reference.empty or current.empty:
+        return 0.0
+
+    a = reference[cols].to_numpy(dtype=float)
+    b = current[cols].to_numpy(dtype=float)
+
+    std = np.nanstd(a, axis=0)
+    valid = np.isfinite(std) & (std > 1e-8)
+
+    if not valid.any():
+        return 0.0
+
+    mean_a = np.nanmean(a, axis=0)
+    mean_b = np.nanmean(b, axis=0)
+
+    shifts = np.abs(mean_b - mean_a) / np.where(
+        std > 1e-8, std, np.nan
+    )
+
+    finite = shifts[np.isfinite(shifts)]
+    return float(np.mean(finite)) if len(finite) else 0.0
+
+
+def adaptive_reference_scores(
+    history_scores,
+    new_scores,
+    max_history=5000,
+):
+    """Keep a bounded, chronological score reference."""
+    history = np.asarray(history_scores, dtype=float)
+    new = np.asarray(new_scores, dtype=float)
+
+    merged = np.concatenate([history, new])
+    merged = merged[np.isfinite(merged)]
+
+    if len(merged) > max_history:
+        merged = merged[-max_history:]
+
+    return merged
+
+
+def adaptive_risk_threshold(
+    reference_fused_scores,
+    quantile=0.98,
+):
+    """Calculate a threshold from the supplied reference scores."""
+    if not 0 < quantile < 1:
+        raise ValueError("quantile must be between 0 and 1.")
+
+    vals = np.asarray(reference_fused_scores, dtype=float)
+    vals = vals[np.isfinite(vals)]
+
+    if len(vals) == 0:
+        raise ValueError("Reference scores are required.")
+
+    return float(np.quantile(vals, quantile))
+
+
+class DriftAwareRecalibrator:
+    """
+    Sequential score recalibration.
+
+    Each batch is scored against the reference available BEFORE that
+    batch. Only after scoring and alert assignment may the batch be
+    added to the reference for future batches.
+    """
+
+    def __init__(
+        self,
+        quantile=0.98,
+        max_history=5000,
+        min_reference=100,
+    ):
+        self.quantile = quantile
+        self.max_history = max_history
+        self.min_reference = min_reference
+        self.reference_scores = None
+        self.log = []
+
+    def fit(self, historical_scores):
+        scores = np.asarray(historical_scores, dtype=float)
+        scores = scores[np.isfinite(scores)]
+
+        if len(scores) < self.min_reference:
+            raise ValueError(
+                f"Need at least {self.min_reference} historical scores."
+            )
+
+        self.reference_scores = scores[-self.max_history:].copy()
+        return self
+
+    def process_batch(
+        self,
+        batch_scores,
+        batch_start,
+        drift_score=None,
+        drift_limit=0.5,
+    ):
+        if self.reference_scores is None:
+            raise RuntimeError("Call fit() with historical scores first.")
+
+        scores = np.asarray(batch_scores, dtype=float)
+        valid = np.isfinite(scores)
+
+        # Use the old reference before incorporating this batch.
+        old_threshold = adaptive_risk_threshold(
+            self.reference_scores, self.quantile
+        )
+        old_reference = self.reference_scores.copy()
+
+        alerts = np.zeros(len(scores), dtype=int)
+        alerts[valid] = (scores[valid] >= old_threshold).astype(int)
+
+        drift_detected = (
+            drift_score is not None
+            and np.isfinite(drift_score)
+            and drift_score >= drift_limit
+        )
+
+        # Update only AFTER current batch alerts are determined.
+        # The batch can affect subsequent batches, never its own threshold.
+        if drift_detected:
+            self.reference_scores = adaptive_reference_scores(
+                old_reference,
+                scores[valid],
+                self.max_history,
+            )
+
+        new_threshold = adaptive_risk_threshold(
+            self.reference_scores, self.quantile
+        )
+
+        self.log.append({
+            "batch_start": str(batch_start),
+            "reference_size_before": len(old_reference),
+            "drift_score": drift_score,
+            "drift_detected": bool(drift_detected),
+            "threshold_before": old_threshold,
+            "threshold_after": new_threshold,
+            "reference_updated": bool(drift_detected),
+            "reference_size_after": len(self.reference_scores),
+        })
+
+        return {
+            "alerts": alerts,
+            "threshold_used": old_threshold,
+            "threshold_next_batch": new_threshold,
+            "drift_detected": bool(drift_detected),
+        }
+
+    def get_log(self):
+        return pd.DataFrame(self.log)
+
+===== FILE: \src\evaluation.py =====
+import numpy as np
+from sklearn.metrics import precision_score, recall_score, f1_score, confusion_matrix, roc_auc_score
+
+def evaluate_labels(y_true, anomaly_scores, alert_threshold):
+    """Post-hoc evaluation only. Do not use y_true to set the threshold."""
+    y = np.asarray(y_true).astype(int)
+    scores = np.asarray(anomaly_scores, dtype=float)
+    pred = (scores >= float(alert_threshold)).astype(int)
+    tn, fp, fn, tp = confusion_matrix(y, pred, labels=[0, 1]).ravel()
+    result = {
+        "precision": float(precision_score(y, pred, zero_division=0)),
+        "recall": float(recall_score(y, pred, zero_division=0)),
+        "f1": float(f1_score(y, pred, zero_division=0)),
+        "false_positive_rate": float(fp / max(1, fp + tn)),
+        "true_positive_rate": float(tp / max(1, tp + fn)),
+        "alerts": int(pred.sum()),
+        "rows": int(len(y)),
+    }
+    try:
+        result["roc_auc"] = float(roc_auc_score(y, scores))
+    except ValueError:
+        result["roc_auc"] = None
+    return result
+
+def ranking_stability(scores_a, scores_b, top_fraction=0.1):
+    """Jaccard overlap between top-scoring rows under two score vectors."""
+    a, b = np.asarray(scores_a), np.asarray(scores_b)
+    n = min(len(a), len(b))
+    if n == 0:
+        return float("nan")
+    k = max(1, int(n * top_fraction))
+    top_a = set(np.argsort(a[-n:])[-k:])
+    top_b = set(np.argsort(b[-n:])[-k:])
+    return len(top_a & top_b) / max(1, len(top_a | top_b))
+
+===== FILE: \src\explainability.py =====
+
+"""
+SHAP explanations for Isolation Forest anomaly screening.
+
+This module explains the Isolation Forest model's decision function.
+It does not calculate the REA score yet.
+"""
+
+import numpy as np
+import pandas as pd
+import shap
+
+
+def explain_isolation_forest(
+    model,
+    background_data,
+    samples_to_explain,
+    feature_names,
+    max_background=100,
+):
+    """
+    Explain Isolation Forest scores using SHAP.
+
+    Parameters
+    ----------
+    model:
+        Fitted IsolationForestDetector from src.models.
+
+    background_data:
+        Scaled training features as a NumPy array.
+
+    samples_to_explain:
+        Scaled samples to explain as a NumPy array.
+
+    feature_names:
+        Names of the model input features.
+
+    max_background:
+        Maximum training samples used as SHAP background data.
+
+    Returns
+    -------
+    explanation_table:
+        Long-format table of SHAP feature contributions.
+
+    Important
+    ---------
+    Contributions explain the model output selected below.
+    They are not proof that a user's behavior is malicious.
+    """
+
+    background_data = np.asarray(
+        background_data, dtype=float
+    )
+    samples_to_explain = np.asarray(
+        samples_to_explain, dtype=float
+    )
+
+    if background_data.ndim != 2:
+        raise ValueError("Background data must be two-dimensional.")
+
+    if samples_to_explain.ndim != 2:
+        raise ValueError("Samples to explain must be two-dimensional.")
+
+    if background_data.shape[1] != samples_to_explain.shape[1]:
+        raise ValueError(
+            "Background and explanation data must have "
+            "the same number of features."
+        )
+
+    if background_data.shape[1] != len(feature_names):
+        raise ValueError(
+            "Feature-name count does not match the model input."
+        )
+
+    if len(background_data) == 0 or len(samples_to_explain) == 0:
+        raise ValueError("Background and explanation data cannot be empty.")
+
+    rng = np.random.default_rng(42)
+
+    background_size = min(
+        max_background, len(background_data)
+    )
+
+    background_indices = rng.choice(
+        len(background_data),
+        size=background_size,
+        replace=False,
+    )
+
+    background = background_data[background_indices]
+
+    # Isolation Forest's decision_function returns higher values
+    # for more normal observations. Negating it gives an anomaly
+    # direction: larger values indicate more anomalous observations.
+    def anomaly_function(values):
+        values = np.asarray(values, dtype=float)
+        return -np.asarray(model.model.decision_function(values))
+
+    explainer = shap.KernelExplainer(
+        anomaly_function,
+        background,
+    )
+
+    shap_values = explainer.shap_values(
+        samples_to_explain,
+        nsamples="auto",
+    )
+
+    shap_values = np.asarray(shap_values)
+
+    if shap_values.ndim == 3 and shap_values.shape[-1] == 1:
+        shap_values = shap_values[..., 0]
+
+    if shap_values.shape != samples_to_explain.shape:
+        raise ValueError(
+            f"Unexpected SHAP output shape: {shap_values.shape}"
+        )
+
+    anomaly_scores = anomaly_function(samples_to_explain)
+
+    rows = []
+
+    for sample_index in range(len(samples_to_explain)):
+        for feature_index, feature_name in enumerate(feature_names):
+            rows.append({
+                "sample_index": sample_index,
+                "feature": feature_name,
+                "feature_value_scaled": float(
+                    samples_to_explain[
+                        sample_index, feature_index
+                    ]
+                ),
+                "shap_value": float(
+                    shap_values[sample_index, feature_index]
+                ),
+                "absolute_shap_value": float(
+                    abs(shap_values[sample_index, feature_index])
+                ),
+                "anomaly_score": float(
+                    anomaly_scores[sample_index]
+                ),
+            })
+
+    return pd.DataFrame(rows)
+
+===== FILE: \src\feature_extraction.py =====
+"""Generic event-log aggregation template.
+
+Adapt column names and event-category mappings to the CERT R4.2 files you actually have.
+Do not assume every CERT table has the same schema.
+"""
+import pandas as pd
+
+def aggregate_events_to_user_day(
+    events: pd.DataFrame,
+    user_col: str,
+    timestamp_col: str,
+    event_name: str | None = None,
+    entity_col: str | None = None,
+) -> pd.DataFrame:
+    """Aggregate a single event table to one row per user-day.
+
+    Returns user_id, date, event_count, optional event-type counts and unique-entity count.
+    """
+    required = [user_col, timestamp_col]
+    missing = [c for c in required if c not in events.columns]
+    if missing:
+        raise ValueError(f"Missing required event columns: {missing}")
+    work = events.copy()
+    work["date"] = pd.to_datetime(work[timestamp_col], errors="coerce").dt.floor("D")
+    work = work.dropna(subset=[user_col, "date"])
+    work = work.rename(columns={user_col: "user_id"})
+    grouped = work.groupby(["user_id", "date"], dropna=False)
+    out = grouped.size().rename("event_count").reset_index()
+    if event_name and event_name in work.columns:
+        counts = pd.crosstab(
+            [work["user_id"], work["date"]], work[event_name]
+        ).add_prefix("event_").reset_index()
+        out = out.merge(counts, on=["user_id", "date"], how="left")
+    if entity_col and entity_col in work.columns:
+        unique = grouped[entity_col].nunique().rename("unique_entity_count").reset_index()
+        out = out.merge(unique, on=["user_id", "date"], how="left")
+    return out.fillna(0)
+
+
+def merge_user_day_tables(tables: list[pd.DataFrame]) -> pd.DataFrame:
+    """Outer-join per-channel user-day tables; missing channel activity becomes zero."""
+    if not tables:
+        raise ValueError("Pass at least one aggregated table.")
+    result = tables[0].copy()
+    for table in tables[1:]:
+        result = result.merge(table, on=["user_id", "date"], how="outer")
+    feature_cols = [c for c in result.columns if c not in {"user_id", "date"}]
+    result[feature_cols] = result[feature_cols].fillna(0)
+    return result.sort_values(["date", "user_id"]).reset_index(drop=True)
+
+===== FILE: \src\inspect_dataset.py =====
+
+from pathlib import Path
+import pandas as pd
+
+data_dir = Path("data/processed")
+
+files = [
+    "feature_matrix_v1.parquet",
+    "master_behavioral_matrix.parquet",
+]
+
+for filename in files:
+    path = data_dir / filename
+
+    print("\n" + "=" * 60)
+    print("FILE:", filename)
+
+    try:
+        df = pd.read_parquet(path)
+
+        print("Rows:", len(df))
+        print("Columns:", len(df.columns))
+        print("\nColumn names:")
+        print(df.columns.tolist())
+
+        print("\nData types:")
+        print(df.dtypes.to_string())
+
+        print("\nFirst 3 rows:")
+        print(df.head(3).to_string(max_cols=10))
+
+        print("\nMissing values:")
+        print(df.isnull().sum().sort_values(
+            ascending=False
+        ).head(10).to_string())
+
+    except Exception as error:
+        print("ERROR:", error)
+
+===== FILE: \src\models.py =====
+import numpy as np
+from sklearn.ensemble import IsolationForest
+from sklearn.preprocessing import StandardScaler
+
+class AutoencoderDetector:
+    """Small Keras autoencoder wrapper; anomaly score is per-row reconstruction MSE."""
+    def __init__(self, epochs=15, batch_size=128, random_state=42):
+        self.epochs = epochs
+        self.batch_size = batch_size
+        self.random_state = random_state
+        self.scaler = StandardScaler()
+        self.model = None
+
+    def fit(self, X):
+        import tensorflow as tf
+        tf.keras.utils.set_random_seed(self.random_state)
+        Xs = self.scaler.fit_transform(np.asarray(X, dtype=float))
+        n_features = Xs.shape[1]
+        inputs = tf.keras.Input(shape=(n_features,))
+        width = max(4, min(32, n_features * 2))
+        encoded = tf.keras.layers.Dense(width, activation="relu")(inputs)
+        encoded = tf.keras.layers.Dense(max(2, n_features // 2), activation="relu")(encoded)
+        decoded = tf.keras.layers.Dense(width, activation="relu")(encoded)
+        outputs = tf.keras.layers.Dense(n_features, activation="linear")(decoded)
+        self.model = tf.keras.Model(inputs, outputs)
+        self.model.compile(optimizer="adam", loss="mse")
+        self.model.fit(
+            Xs, Xs, epochs=self.epochs, batch_size=self.batch_size,
+            shuffle=True, verbose=0, validation_split=0.0
+        )
+        return self
+
+    def score(self, X):
+        if self.model is None:
+            raise RuntimeError("AutoencoderDetector must be fitted first.")
+        Xs = self.scaler.transform(np.asarray(X, dtype=float))
+        reconstructed = self.model.predict(Xs, verbose=0)
+        return np.mean(np.square(Xs - reconstructed), axis=1)
+
+    def feature_reconstruction_contributions(self, X):
+        """Non-SHAP fallback: standardized per-feature squared reconstruction errors."""
+        Xs = self.scaler.transform(np.asarray(X, dtype=float))
+        reconstructed = self.model.predict(Xs, verbose=0)
+        return np.square(Xs - reconstructed)
+
+
+class IsolationForestDetector:
+    def __init__(self, contamination="auto", random_state=42, n_estimators=200):
+        self.model = IsolationForest(
+            contamination=contamination, random_state=random_state,
+            n_estimators=n_estimators, n_jobs=-1
+        )
+
+    def fit(self, X):
+        self.model.fit(np.asarray(X, dtype=float))
+        return self
+
+    def score(self, X):
+        # sklearn's decision_function is higher for normal points; invert it.
+        return -self.model.decision_function(np.asarray(X, dtype=float))
+
+===== FILE: \src\rea.py =====
+
+import numpy as np
+
+
+def rea_row_scores(
+    feature_contributions,
+    feature_values,
+    top_k=3,
+    epsilon=1e-8,
+):
+    """
+    Calculate a provisional REA score for every row.
+
+    Higher scores mean more of the top-k attribution mass
+    belongs to features with absolute standardized values >= 1.
+    This is a consistency proxy, not proof of causal correctness.
+    """
+    contrib = np.asarray(feature_contributions, dtype=float)
+    values = np.asarray(feature_values, dtype=float)
+
+    if contrib.ndim != 2 or values.ndim != 2:
+        raise ValueError("Inputs must be 2D arrays.")
+
+    if contrib.shape != values.shape:
+        raise ValueError("Contributions and values must have equal shapes.")
+
+    if not isinstance(top_k, int) or isinstance(top_k, bool) or top_k < 1:
+        raise ValueError("top_k must be a positive integer.")
+
+    if epsilon <= 0:
+        raise ValueError("epsilon must be positive.")
+
+    if not np.isfinite(contrib).all() or not np.isfinite(values).all():
+        raise ValueError("Inputs must contain only finite values.")
+
+    if contrib.shape[1] == 0:
+        raise ValueError("At least one feature is required.")
+
+    scores = np.zeros(len(contrib), dtype=float)
+
+    for i in range(len(contrib)):
+        importance = np.abs(contrib[i])
+        indices = np.argsort(importance)[-min(top_k, len(importance)):]
+        selected = importance[indices]
+        total_mass = selected.sum()
+
+        if total_mass > epsilon:
+            unusual = np.abs(values[i, indices]) >= 1.0
+            scores[i] = selected[unusual].sum() / total_mass
+
+    return scores
+
+
+def candidate_rea_score(
+    feature_contributions,
+    feature_values,
+    high_risk_mask,
+    top_k=3,
+    epsilon=1e-8,
+):
+    """
+    Return the mean provisional REA score for selected high-risk rows.
+
+    Returns NaN if no rows are selected.
+    """
+    contrib = np.asarray(feature_contributions, dtype=float)
+    values = np.asarray(feature_values, dtype=float)
+    mask = np.asarray(high_risk_mask, dtype=bool)
+
+    if contrib.ndim != 2 or values.ndim != 2:
+        raise ValueError("Contributions and values must be 2D arrays.")
+
+    if contrib.shape != values.shape:
+        raise ValueError("Contributions and values must have equal shapes.")
+
+    if mask.ndim != 1 or len(mask) != len(contrib):
+        raise ValueError("Risk mask length must match row count.")
+
+    row_scores = rea_row_scores(
+        contrib,
+        values,
+        top_k=top_k,
+        epsilon=epsilon,
+    )
+
+    if not np.any(mask):
+        return float("nan")
+
+    return float(np.mean(row_scores[mask]))
+
+===== FILE: \src\run_cert_ae_if_experiment.py =====
+
+import json
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+from sklearn.preprocessing import StandardScaler
+
+from src.data_loader import load_user_day_data
+from src.models import AutoencoderDetector, IsolationForestDetector
+from src.calibration import PercentileCalibrator, late_fusion
+
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA_PATH = ROOT / "data" / "processed" / "feature_matrix_v1.parquet"
+RESULTS = ROOT / "experiments" / "results"
+RESULTS.mkdir(parents=True, exist_ok=True)
+
+SEED = 42
+TRAIN_FRACTION = 0.70
+ALERT_QUANTILE = 0.98
+
+
+def main():
+    # Load the existing processed dataset.
+    frame, feature_cols = load_user_day_data(str(DATA_PATH))
+
+    # Split by unique dates to prevent the same date entering both sets.
+    unique_dates = frame["date"].drop_duplicates().sort_values().to_numpy()
+    split_index = int(len(unique_dates) * TRAIN_FRACTION)
+
+    if split_index <= 0 or split_index >= len(unique_dates):
+        raise ValueError("Invalid chronological split.")
+
+    split_date = pd.Timestamp(unique_dates[split_index])
+
+    train = frame[frame["date"] < split_date].copy()
+    test = frame[frame["date"] >= split_date].copy()
+
+    if train.empty or test.empty:
+        raise ValueError("Training or testing partition is empty.")
+
+    if train["date"].max() >= test["date"].min():
+        raise ValueError("Training and testing dates overlap.")
+
+    X_train = train[feature_cols].to_numpy(dtype=np.float32)
+    X_test = test[feature_cols].to_numpy(dtype=np.float32)
+
+    print("\n=== DATA SPLIT ===")
+    print(f"Training rows: {len(train):,}")
+    print(f"Testing rows:  {len(test):,}")
+    print(f"Features:      {len(feature_cols)}")
+    print(f"Training end:  {train['date'].max()}")
+    print(f"Testing start: {test['date'].min()}")
+
+    # Isolation Forest with training-only preprocessing.
+    print("\nFitting Isolation Forest...")
+    if_scaler = StandardScaler()
+    X_train_if = if_scaler.fit_transform(X_train)
+    X_test_if = if_scaler.transform(X_test)
+
+    if_model = IsolationForestDetector(
+        n_estimators=200,
+        random_state=SEED
+    ).fit(X_train_if)
+
+    if_train_scores = if_model.score(X_train_if)
+    if_test_scores = if_model.score(X_test_if)
+
+    # Autoencoder with its own training-fitted scaler.
+    print("\nFitting Autoencoder (10 epochs)...")
+    ae_model = AutoencoderDetector(
+        epochs=10,
+        batch_size=512,
+        random_state=SEED
+    ).fit(X_train)
+
+    ae_train_scores = ae_model.score(X_train)
+    ae_test_scores = ae_model.score(X_test)
+
+    # Calibrate using training scores only.
+    if_calibrator = PercentileCalibrator().fit(if_train_scores)
+    ae_calibrator = PercentileCalibrator().fit(ae_train_scores)
+
+    if_train_cal = if_calibrator.transform(if_train_scores)
+    if_test_cal = if_calibrator.transform(if_test_scores)
+
+    ae_train_cal = ae_calibrator.transform(ae_train_scores)
+    ae_test_cal = ae_calibrator.transform(ae_test_scores)
+
+    # Combined score is the mean of the calibrated model scores.
+    combined_train = late_fusion(if_train_cal, ae_train_cal)
+    combined_test = late_fusion(if_test_cal, ae_test_cal)
+
+    # Derive a separate threshold for each approach from training only.
+    thresholds = {
+        "isolation_forest": float(
+            np.quantile(if_train_cal, ALERT_QUANTILE)
+        ),
+        "autoencoder": float(
+            np.quantile(ae_train_cal, ALERT_QUANTILE)
+        ),
+        "combined": float(
+            np.quantile(combined_train, ALERT_QUANTILE)
+        ),
+    }
+
+    # Apply each training-derived threshold to training and test scores.
+    train_alerts = {
+        "isolation_forest": if_train_cal >= thresholds["isolation_forest"],
+        "autoencoder": ae_train_cal >= thresholds["autoencoder"],
+        "combined": combined_train >= thresholds["combined"],
+    }
+
+    test_alerts = {
+        "isolation_forest": if_test_cal >= thresholds["isolation_forest"],
+        "autoencoder": ae_test_cal >= thresholds["autoencoder"],
+        "combined": combined_test >= thresholds["combined"],
+    }
+
+    # Save test scores and each model's alert decision.
+    output = test[["user_id", "date"]].copy()
+    output["if_score"] = if_test_scores
+    output["if_calibrated"] = if_test_cal
+    output["if_threshold"] = thresholds["isolation_forest"]
+    output["if_alert"] = test_alerts["isolation_forest"]
+
+    output["ae_score"] = ae_test_scores
+    output["ae_calibrated"] = ae_test_cal
+    output["ae_threshold"] = thresholds["autoencoder"]
+    output["ae_alert"] = test_alerts["autoencoder"]
+
+    output["combined_score"] = combined_test
+    output["combined_threshold"] = thresholds["combined"]
+    output["combined_alert"] = test_alerts["combined"]
+
+    scores_path = RESULTS / "ae_if_fair_anomaly_scores.csv"
+    output.to_csv(scores_path, index=False)
+
+    # Create a comparable alert-rate table.
+    model_names = {
+        "isolation_forest": "Isolation Forest",
+        "autoencoder": "Autoencoder",
+        "combined": "Combined model",
+    }
+
+    comparison_rows = []
+
+    for key, name in model_names.items():
+        train_count = int(np.sum(train_alerts[key]))
+        test_count = int(np.sum(test_alerts[key]))
+
+        comparison_rows.append({
+            "model": name,
+            "training_threshold": thresholds[key],
+            "training_alert_count": train_count,
+            "training_alert_rate_pct": 100 * train_count / len(train),
+            "test_alert_count": test_count,
+            "test_alert_rate_pct": 100 * test_count / len(test),
+            "threshold_quantile": ALERT_QUANTILE,
+        })
+
+    comparison = pd.DataFrame(comparison_rows)
+    comparison_path = RESULTS / "ae_if_fair_comparison.csv"
+    comparison.to_csv(comparison_path, index=False)
+
+    # Save experiment settings and limitations.
+    summary = {
+        "dataset": DATA_PATH.name,
+        "train_rows": int(len(train)),
+        "test_rows": int(len(test)),
+        "feature_count": int(len(feature_cols)),
+        "features": feature_cols,
+        "train_end": str(train["date"].max()),
+        "test_start": str(test["date"].min()),
+        "split_by_unique_dates": True,
+        "autoencoder_epochs": 10,
+        "autoencoder_batch_size": 512,
+        "random_seed": SEED,
+        "alert_quantile": ALERT_QUANTILE,
+        "training_derived_thresholds": thresholds,
+        "models": list(model_names.values()),
+        "ground_truth_available_in_feature_matrix": False,
+        "interpretation": (
+            "Thresholds are derived from training scores only. "
+            "Alert rates describe flagged records, not detection accuracy. "
+            "Ground-truth evaluation is needed to estimate precision, "
+            "recall, and F1."
+        ),
+    }
+
+    summary_path = RESULTS / "ae_if_fair_experiment_summary.json"
+    summary_path.write_text(
+        json.dumps(summary, indent=2),
+        encoding="utf-8"
+    )
+
+    print("\n=== FAIR ALERT-RATE COMPARISON ===")
+    print(comparison.to_string(index=False, formatters={
+        "training_threshold": "{:.6f}".format,
+        "training_alert_rate_pct": "{:.3f}".format,
+        "test_alert_rate_pct": "{:.3f}".format,
+    }))
+
+    print("\nNew files saved:")
+    print(scores_path)
+    print(comparison_path)
+    print(summary_path)
+    print("\nExisting experiment result files were not overwritten.")
+
+
+if __name__ == "__main__":
+    main()
+
+===== FILE: \src\run_cert_experiment.py =====
+
+import json
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+from sklearn.preprocessing import StandardScaler
+
+from src.data_loader import load_user_day_data
+from src.models import IsolationForestDetector
+from src.drift import population_shift_score
+
+
+ROOT = Path(__file__).resolve().parents[1]
+RESULTS = ROOT / "experiments" / "results"
+INPUT = ROOT / "data" / "processed" / "feature_matrix_v1.parquet"
+
+QUANTILE = 0.98
+BATCH_DAYS = 7
+REFERENCE_DAYS = 56
+DRIFT_LIMIT = 0.023748
+MAX_HISTORY = 5000
+RANDOM_STATE = 42
+
+
+def percentile_scores(reference, scores):
+    """Convert anomaly scores to empirical percentile ranks."""
+    reference = np.asarray(reference, dtype=float)
+    reference = np.sort(reference[np.isfinite(reference)])
+    scores = np.asarray(scores, dtype=float)
+
+    if len(reference) == 0:
+        raise ValueError("Calibration reference is empty.")
+
+    return (
+        np.searchsorted(reference, scores, side="right")
+        / len(reference)
+    )
+
+
+def main():
+    RESULTS.mkdir(parents=True, exist_ok=True)
+
+    # 1. Load and chronologically split the dataset.
+    frame, feature_cols = load_user_day_data(str(INPUT))
+
+    frame = frame.sort_values(
+        ["date", "user_id"]
+    ).reset_index(drop=True)
+
+    unique_dates = np.sort(frame["date"].unique())
+    cut = int(len(unique_dates) * 0.70)
+    cut = max(1, min(cut, len(unique_dates) - 1))
+    cutoff_date = unique_dates[cut]
+
+    train = frame[frame["date"] < cutoff_date].copy()
+    test = frame[frame["date"] >= cutoff_date].copy()
+
+    if train.empty or test.empty:
+        raise ValueError("Chronological split produced an empty partition.")
+
+    train = train.sort_values(
+        ["date", "user_id"]
+    ).reset_index(drop=True)
+
+    test = test.sort_values(
+        ["date", "user_id"]
+    ).reset_index(drop=True)
+
+    frame.to_csv(
+        RESULTS / "user_day_features.csv",
+        index=False,
+    )
+
+    print("Dataset:", INPUT.name)
+    print("Total rows:", len(frame))
+    print("Training rows:", len(train))
+    print("Testing rows:", len(test))
+    print("Features:", len(feature_cols))
+    print("Training ends:", train["date"].max())
+    print("Testing starts:", test["date"].min())
+
+    # 2. Fit preprocessing and the anomaly detector on training only.
+    scaler = StandardScaler()
+
+    X_train = scaler.fit_transform(
+        train[feature_cols].to_numpy(dtype=float)
+    )
+
+    detector = IsolationForestDetector(
+        random_state=RANDOM_STATE,
+        n_estimators=200,
+    ).fit(X_train)
+
+    train_scores = np.asarray(
+        detector.score(X_train), dtype=float
+    )
+
+    fixed_threshold = float(
+        np.quantile(train_scores, QUANTILE)
+    )
+
+    # Keep dates alongside training features and anomaly scores.
+    feature_history = train[["date", "user_id"]].copy()
+    feature_history[feature_cols] = X_train
+
+    score_history = train[["date"]].copy()
+    score_history["raw_score"] = train_scores
+
+    # The recalibration-only method uses a fixed percentile boundary.
+    train_calibrated = percentile_scores(
+        train_scores, train_scores
+    )
+
+    fixed_calibrated_threshold = float(
+        np.quantile(train_calibrated, QUANTILE)
+    )
+
+    # Initialize the adaptive raw-score history using recent training scores.
+    adaptive_raw_history = train_scores[-MAX_HISTORY:].copy()
+
+    train_end = train["date"].max()
+    initial_start = (
+        train_end - pd.Timedelta(days=REFERENCE_DAYS - 1)
+    )
+
+    initial_score_mask = (
+        (score_history["date"] >= initial_start)
+        & (score_history["date"] <= train_end)
+    )
+
+    initial_score_reference = score_history.loc[
+        initial_score_mask, "raw_score"
+    ].to_numpy()
+
+    if len(initial_score_reference) == 0:
+        raise ValueError("Initial 56-day score reference is empty.")
+
+    print("Initial reference start:", initial_start)
+    print("Initial reference end:", train_end)
+    print("Initial score-reference rows:", len(initial_score_reference))
+    print("Provisional drift cutoff:", DRIFT_LIMIT)
+
+    # 3. Divide the test period into consecutive seven-day date batches.
+    test_dates = pd.Series(
+        test["date"].drop_duplicates().sort_values()
+    ).reset_index(drop=True)
+
+    date_groups = [
+        test_dates.iloc[i:i + BATCH_DAYS]
+        for i in range(0, len(test_dates), BATCH_DAYS)
+    ]
+
+    scored_batches = []
+    drift_logs = []
+
+    # 4. Score each batch using historical data available before it begins.
+    for batch_number, dates in enumerate(date_groups, start=1):
+        batch = test[
+            test["date"].isin(dates)
+        ].copy()
+
+        if batch.empty:
+            continue
+
+        batch_start = batch["date"].min()
+        batch_end = batch["date"].max()
+
+        # Select feature observations from the preceding 56 calendar days.
+        reference_start = (
+            batch_start - pd.Timedelta(days=REFERENCE_DAYS)
+        )
+
+        feature_mask = (
+            (feature_history["date"] >= reference_start)
+            & (feature_history["date"] < batch_start)
+        )
+
+        reference_features = feature_history.loc[
+            feature_mask, feature_cols
+        ]
+
+        if reference_features.empty:
+            raise ValueError(
+                f"Feature reference is empty for batch {batch_number}."
+            )
+
+        # Select historical anomaly scores from the same 56-day window.
+        score_mask = (
+            (score_history["date"] >= reference_start)
+            & (score_history["date"] < batch_start)
+        )
+
+        score_reference = score_history.loc[
+            score_mask, "raw_score"
+        ].to_numpy()
+
+        if len(score_reference) == 0:
+            raise ValueError(
+                f"Score reference is empty for batch {batch_number}."
+            )
+
+        X_batch = scaler.transform(
+            batch[feature_cols].to_numpy(dtype=float)
+        )
+
+        batch_features = pd.DataFrame(
+            X_batch, columns=feature_cols
+        )
+
+        raw_scores = np.asarray(
+            detector.score(X_batch), dtype=float
+        )
+
+        # Drift detection compares current features with prior features.
+        drift_score = float(
+            population_shift_score(
+                reference_features[feature_cols].reset_index(drop=True),
+                batch_features,
+            )
+        )
+
+        drift_detected = bool(drift_score >= DRIFT_LIMIT)
+
+        # Calibrate using only scores from the preceding 56 calendar days.
+        recalibrated_scores = percentile_scores(
+            score_reference, raw_scores
+        )
+
+        # Method 1: fixed training-period threshold.
+        fixed_alerts = (
+            raw_scores >= fixed_threshold
+        ).astype(int)
+
+        # Method 2: recalibrated scores with a fixed percentile boundary.
+        recalibration_only_alerts = (
+            recalibrated_scores >= fixed_calibrated_threshold
+        ).astype(int)
+
+        # Method 3: adaptive threshold based on prior raw scores.
+        adaptive_threshold_used = float(
+            np.quantile(adaptive_raw_history, QUANTILE)
+        )
+
+        adaptive_alerts = (
+            raw_scores >= adaptive_threshold_used
+        ).astype(int)
+
+        # Method 4: recalibrated scores and an adaptive percentile boundary.
+        calibrated_history = percentile_scores(
+            score_reference, adaptive_raw_history
+        )
+
+        full_threshold_used = float(
+            np.quantile(calibrated_history, QUANTILE)
+        )
+
+        full_alerts = (
+            recalibrated_scores >= full_threshold_used
+        ).astype(int)
+
+        # Save this batch's results before updating any history.
+        out = batch[["user_id", "date"]].copy()
+
+        out["raw_anomaly_score"] = raw_scores
+        out["recalibrated_score"] = recalibrated_scores
+        out["drift_score"] = drift_score
+        out["drift_detected"] = int(drift_detected)
+
+        out["fixed_threshold"] = fixed_threshold
+        out["fixed_alert"] = fixed_alerts
+
+        out["recalibration_only_alert"] = (
+            recalibration_only_alerts
+        )
+
+        out["adaptive_threshold_used"] = adaptive_threshold_used
+        out["adaptive_threshold_alert"] = adaptive_alerts
+
+        out["full_threshold_used"] = full_threshold_used
+        out["full_proposed_alert"] = full_alerts
+
+        out["batch_number"] = batch_number
+        scored_batches.append(out)
+
+        # Record reference details before updating history.
+        score_reference_size = len(score_reference)
+        feature_reference_size = len(reference_features)
+
+        score_reference_threshold = float(
+            np.quantile(score_reference, QUANTILE)
+        )
+
+        # Add current feature rows only after scoring.
+        new_feature_history = batch[
+            ["date", "user_id"]
+        ].copy()
+
+        new_feature_history[feature_cols] = X_batch
+
+        feature_history = pd.concat(
+            [feature_history, new_feature_history],
+            ignore_index=True,
+        )
+
+        # Add current scores only after scoring.
+        # The next batch will select its own preceding 56-day window.
+        new_score_history = pd.DataFrame({
+            "date": batch["date"].to_numpy(),
+            "raw_score": raw_scores,
+        })
+
+        score_history = pd.concat(
+            [score_history, new_score_history],
+            ignore_index=True,
+        )
+
+        # Advance the adaptive raw-score history after every batch.
+        adaptive_raw_history = np.concatenate(
+            [adaptive_raw_history, raw_scores]
+        )[-MAX_HISTORY:]
+
+        drift_logs.append({
+            "batch_number": batch_number,
+            "batch_start": batch_start,
+            "batch_end": batch_end,
+            "rows": len(batch),
+            "reference_start": reference_start,
+            "reference_end": batch_start - pd.Timedelta(days=1),
+            "reference_days": REFERENCE_DAYS,
+            "rows_in_feature_reference": feature_reference_size,
+            "rows_in_score_reference": score_reference_size,
+            "drift_score": drift_score,
+            "drift_limit": DRIFT_LIMIT,
+            "drift_detected": drift_detected,
+            "score_reference_threshold_before": score_reference_threshold,
+            "score_reference_updated_after_batch": True,
+            "adaptive_raw_threshold_used": adaptive_threshold_used,
+            "full_calibrated_threshold_used": full_threshold_used,
+        })
+
+        if batch_number == 1 or drift_detected:
+            print(
+                f"Batch {batch_number}: "
+                f"{batch_start.date()} to {batch_end.date()}, "
+                f"drift={drift_score:.6f}, "
+                f"detected={drift_detected}, "
+                f"score_reference_rows={score_reference_size}"
+            )
+
+    if not scored_batches:
+        raise ValueError("No test batches were processed.")
+
+    # 5. Combine and save experiment results.
+    scored = pd.concat(
+        scored_batches, ignore_index=True
+    )
+
+    drift_log = pd.DataFrame(drift_logs)
+
+    scored.to_csv(
+        RESULTS / "anomaly_scores.csv",
+        index=False,
+    )
+
+    drift_log.to_csv(
+        RESULTS / "drift_and_recalibration_log.csv",
+        index=False,
+    )
+
+    # 6. Compare alert rates.
+    # Ground-truth labels are unavailable; these are not accuracy metrics.
+    methods = {
+        "fixed_baseline": "fixed_alert",
+        "recalibration_only": "recalibration_only_alert",
+        "adaptive_threshold": "adaptive_threshold_alert",
+        "full_proposed": "full_proposed_alert",
+    }
+
+    comparison = []
+
+    for method, column in methods.items():
+        alerts = scored[column].to_numpy(dtype=int)
+
+        comparison.append({
+            "method": method,
+            "rows": len(scored),
+            "alert_count": int(alerts.sum()),
+            "alert_rate": float(alerts.mean()),
+            "ground_truth_labels_available": False,
+            "precision": None,
+            "recall": None,
+            "f1": None,
+        })
+
+    comparison_df = pd.DataFrame(comparison)
+
+    comparison_df.to_csv(
+        RESULTS / "baseline_comparison.csv",
+        index=False,
+    )
+
+    # 7. Save ranking information.
+    ranks = scored[
+        [
+            "date",
+            "user_id",
+            "raw_anomaly_score",
+            "recalibrated_score",
+        ]
+    ].copy()
+
+    ranks["raw_rank"] = ranks[
+        "raw_anomaly_score"
+    ].rank(ascending=False, method="average")
+
+    ranks["recalibrated_rank"] = ranks[
+        "recalibrated_score"
+    ].rank(ascending=False, method="average")
+
+    ranks.to_csv(
+        RESULTS / "ranking_stability.csv",
+        index=False,
+    )
+
+    # 8. Save a reproducible experiment summary.
+    summary = {
+        "dataset": INPUT.name,
+        "dataset_type": (
+            "CERT R4.2-derived feature matrix; "
+            "no ground-truth labels found"
+        ),
+        "rows_total": len(frame),
+        "users": int(frame["user_id"].nunique()),
+        "train_rows": len(train),
+        "test_rows": len(test),
+        "train_end_date": str(train["date"].max()),
+        "test_start_date": str(test["date"].min()),
+        "feature_count": len(feature_cols),
+        "model": "IsolationForest",
+        "quantile": QUANTILE,
+        "batch_days": BATCH_DAYS,
+        "reference_days": REFERENCE_DAYS,
+        "provisional_drift_limit": DRIFT_LIMIT,
+        "drift_batches_detected": int(
+            drift_log["drift_detected"].sum()
+        ),
+        "test_batches_processed": len(drift_log),
+        "fixed_threshold": fixed_threshold,
+        "score_reference_policy": (
+            "Previous 56 calendar days; updated after every batch"
+        ),
+        "methods": comparison,
+        "limitations": [
+            "No ground-truth labels were found in the inspected dataset.",
+            "Alert rates are not precision, recall, F1, or accuracy.",
+            "The drift cutoff is provisional and requires sensitivity analysis.",
+            "The drift score is an exploratory feature mean-shift measure.",
+            "Feature and score references use preceding calendar days only.",
+            "Current-batch observations are added to history only after scoring.",
+            "Derived rolling features require provenance checks for temporal leakage.",
+            "This stage uses Isolation Forest only, not the full AE+IF system.",
+            "SHAP explanations and the REA score are not implemented yet.",
+            "The four alerting methods need further methodological validation.",
+        ],
+    }
+
+    with open(
+        RESULTS / "experiment_summary.json",
+        "w",
+        encoding="utf-8",
+    ) as file:
+        json.dump(
+            summary,
+            file,
+            indent=2,
+            default=str,
+        )
+
+    print("\nEXPERIMENT SUMMARY")
+    print(json.dumps(summary, indent=2, default=str))
+
+    print("\nComparison table:")
+    print(comparison_df.to_string(index=False))
+
+    print("\nSaved outputs to:", RESULTS)
+
+
+if __name__ == "__main__":
+    main()
+
+===== FILE: \src\run_drift_triggered_experiment.py =====
+import json
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+from sklearn.preprocessing import StandardScaler
+
+from src.data_loader import load_user_day_data
+from src.models import IsolationForestDetector
+from src.drift import population_shift_score
+
+
+ROOT = Path(__file__).resolve().parents[1]
+RESULTS = ROOT / "experiments" / "results"
+INPUT = ROOT / "data" / "processed" / "feature_matrix_v1.parquet"
+
+QUANTILE = 0.98
+BATCH_DAYS = 7
+REFERENCE_DAYS = 56
+DRIFT_LIMIT = 0.023748
+MAX_HISTORY = 5000
+RANDOM_STATE = 42
+
+
+def percentile_scores(reference, scores):
+    reference = np.asarray(reference, dtype=float)
+    reference = np.sort(reference[np.isfinite(reference)])
+    scores = np.asarray(scores, dtype=float)
+
+    if len(reference) == 0:
+        raise ValueError("Calibration reference is empty.")
+
+    return np.searchsorted(reference, scores, side="right") / len(reference)
+
+
+def main():
+    RESULTS.mkdir(parents=True, exist_ok=True)
+
+    frame, feature_cols = load_user_day_data(str(INPUT))
+    frame = frame.sort_values(["date", "user_id"]).reset_index(drop=True)
+
+    dates = np.sort(frame["date"].unique())
+    cut = int(len(dates) * 0.70)
+    cut = max(1, min(cut, len(dates) - 1))
+    cutoff_date = dates[cut]
+
+    train = frame[frame["date"] < cutoff_date].copy()
+    test = frame[frame["date"] >= cutoff_date].copy()
+
+    if train.empty or test.empty:
+        raise ValueError("Chronological split produced an empty partition.")
+
+    train = train.sort_values(["date", "user_id"]).reset_index(drop=True)
+    test = test.sort_values(["date", "user_id"]).reset_index(drop=True)
+
+    scaler = StandardScaler()
+    X_train = scaler.fit_transform(train[feature_cols].to_numpy(dtype=float))
+    X_test = scaler.transform(test[feature_cols].to_numpy(dtype=float))
+
+    detector = IsolationForestDetector(
+        random_state=RANDOM_STATE,
+        n_estimators=200,
+    ).fit(X_train)
+
+    train_scores = detector.score(X_train)
+    test = test.copy()
+    test["raw_score"] = detector.score(X_test)
+
+    fixed_threshold = float(np.quantile(train_scores, QUANTILE))
+    adaptive_history = train_scores[-MAX_HISTORY:].copy()
+
+    feature_history = train[["date"]].copy()
+    feature_history[feature_cols] = X_train
+
+    score_history = pd.DataFrame({
+        "date": train["date"].to_numpy(),
+        "score": train_scores,
+    })
+
+    test_dates = pd.Series(test["date"].drop_duplicates().sort_values())
+    batches = [
+        test_dates.iloc[i:i + BATCH_DAYS]
+        for i in range(0, len(test_dates), BATCH_DAYS)
+    ]
+
+    outputs = []
+    logs = []
+
+    for batch_number, date_group in enumerate(batches, start=1):
+        batch_dates = date_group.to_numpy()
+        batch = test[test["date"].isin(batch_dates)].copy()
+        batch_start = batch["date"].min()
+
+        ref_start = batch_start - pd.Timedelta(days=REFERENCE_DAYS)
+        feature_ref = feature_history[
+            (feature_history["date"] >= ref_start)
+            & (feature_history["date"] < batch_start)
+        ]
+        score_ref = score_history.loc[
+            (score_history["date"] >= ref_start)
+            & (score_history["date"] < batch_start),
+            "score",
+        ].to_numpy()
+
+        if feature_ref.empty or len(score_ref) == 0:
+            raise ValueError(f"Empty reference for batch {batch_number}")
+
+        X_batch = batch[feature_cols].to_numpy(dtype=float)
+        batch_features = pd.DataFrame(X_batch, columns=feature_cols)
+
+        drift_score = population_shift_score(
+            feature_ref[feature_cols].reset_index(drop=True),
+            batch_features,
+        )
+        drift_detected = bool(drift_score >= DRIFT_LIMIT)
+
+        raw_scores = batch["raw_score"].to_numpy(dtype=float)
+        calibrated = percentile_scores(score_ref, raw_scores)
+
+        # Method A: fixed training threshold.
+        fixed_alert = (raw_scores >= fixed_threshold).astype(int)
+
+        # Method B: continuously adaptive raw-score threshold.
+        continuous_threshold = float(np.quantile(adaptive_history, QUANTILE))
+        continuous_alert = (raw_scores >= continuous_threshold).astype(int)
+
+        # Method C: drift-triggered raw-score threshold.
+        # Before drift: fixed training threshold.
+        # During detected drift: use the prior adaptive history threshold.
+        triggered_threshold = (
+            continuous_threshold if drift_detected else fixed_threshold
+        )
+        triggered_alert = (raw_scores >= triggered_threshold).astype(int)
+
+        out = batch[["user_id", "date", "raw_score"]].copy()
+        out["drift_score"] = drift_score
+        out["drift_detected"] = int(drift_detected)
+        out["fixed_alert"] = fixed_alert
+        out["continuous_threshold"] = continuous_threshold
+        out["continuous_alert"] = continuous_alert
+        out["triggered_threshold"] = triggered_threshold
+        out["drift_triggered_alert"] = triggered_alert
+        outputs.append(out)
+
+        logs.append({
+            "batch_number": batch_number,
+            "batch_start": batch["date"].min(),
+            "batch_end": batch["date"].max(),
+            "rows": len(batch),
+            "reference_start": ref_start,
+            "reference_end": batch_start - pd.Timedelta(days=1),
+            "reference_rows": len(score_ref),
+            "drift_score": drift_score,
+            "drift_limit": DRIFT_LIMIT,
+            "drift_detected": drift_detected,
+            "fixed_threshold": fixed_threshold,
+            "continuous_threshold": continuous_threshold,
+            "triggered_threshold": triggered_threshold,
+            "adaptive_history_size_before": len(adaptive_history),
+        })
+
+        # Update histories only after current batch decisions are made.
+        new_features = batch[["date"]].copy()
+        new_features[feature_cols] = X_batch
+        feature_history = pd.concat([feature_history, new_features], ignore_index=True)
+
+        new_scores = pd.DataFrame({
+            "date": batch["date"].to_numpy(),
+            "score": raw_scores,
+        })
+        score_history = pd.concat([score_history, new_scores], ignore_index=True)
+
+        # Continuous history updates each batch; the trigger only affects
+        # which threshold is selected for alerting in the current batch.
+        adaptive_history = np.concatenate([adaptive_history, raw_scores])[-MAX_HISTORY:]
+
+    scored = pd.concat(outputs, ignore_index=True)
+    log_df = pd.DataFrame(logs)
+
+    method_columns = {
+        "fixed_baseline": "fixed_alert",
+        "continuous_adaptive": "continuous_alert",
+        "drift_triggered": "drift_triggered_alert",
+    }
+
+    comparison = []
+    for method, column in method_columns.items():
+        alerts = scored[column].to_numpy(dtype=int)
+        comparison.append({
+            "method": method,
+            "rows": len(scored),
+            "alert_count": int(alerts.sum()),
+            "alert_rate": float(alerts.mean()),
+            "ground_truth_labels_available": False,
+            "precision": None,
+            "recall": None,
+            "f1": None,
+        })
+
+    scored.to_csv(RESULTS / "drift_triggered_anomaly_scores.csv", index=False)
+    log_df.to_csv(RESULTS / "drift_triggered_batch_log.csv", index=False)
+    pd.DataFrame(comparison).to_csv(
+        RESULTS / "drift_triggered_comparison.csv", index=False
+    )
+
+    summary = {
+        "dataset": INPUT.name,
+        "model": "IsolationForest",
+        "train_rows": len(train),
+        "test_rows": len(test),
+        "train_end_date": str(train["date"].max()),
+        "test_start_date": str(test["date"].min()),
+        "feature_count": len(feature_cols),
+        "quantile": QUANTILE,
+        "batch_days": BATCH_DAYS,
+        "reference_days": REFERENCE_DAYS,
+        "drift_limit": DRIFT_LIMIT,
+        "drift_batches_detected": int(log_df["drift_detected"].sum()),
+        "test_batches": len(log_df),
+        "comparison": comparison,
+        "limitations": [
+            "No reliable user-day ground-truth labels used.",
+            "Alert rates do not establish detection accuracy.",
+            "Drift cutoff is provisional.",
+            "The drift score is an exploratory standardized mean-shift measure.",
+            "Drift-triggered adaptation selects the prior adaptive raw-score threshold during detected drift.",
+            "Feature provenance and temporal leakage require further verification.",
+            "This experiment does not implement explanation alignment or an REA metric.",
+        ],
+    }
+
+    with open(RESULTS / "drift_triggered_summary.json", "w", encoding="utf-8") as f:
+        json.dump(summary, f, indent=2)
+
+    print("\nExperiment complete.")
+    print("Train rows:", len(train))
+    print("Test rows:", len(test))
+    print("Drift batches:", int(log_df["drift_detected"].sum()), "/", len(log_df))
+    print("\nComparison:")
+    print(pd.DataFrame(comparison).to_string(index=False))
+    print("\nSaved new outputs with prefix: drift_triggered_")
+
+
+if __name__ == "__main__":
+    main()
+
+===== FILE: \src\run_experiment.py =====
+import argparse
+import json
+from pathlib import Path
+import numpy as np
+import pandas as pd
+from sklearn.preprocessing import StandardScaler
+
+from src.data_loader import load_user_day_csv, chronological_split
+from src.models import AutoencoderDetector, IsolationForestDetector
+from src.calibration import PercentileCalibrator, late_fusion
+from src.drift import population_shift_score, adaptive_reference_scores, adaptive_risk_threshold
+from src.evaluation import evaluate_labels, ranking_stability
+
+ROOT = Path(__file__).resolve().parents[1]
+RESULTS = ROOT / "experiments" / "results"
+
+def make_synthetic(path):
+    """Generate artificial data only to smoke-test code; not CERT or research evidence."""
+    rng = np.random.default_rng(42)
+    dates = pd.date_range("2025-01-01", periods=60, freq="D")
+    rows = []
+    for d_i, day in enumerate(dates):
+        for u in range(25):
+            shift = 0.5 if d_i >= 42 else 0.0
+            vals = rng.poisson(lam=np.array([5, 3, 2, 1]) * (1 + shift)).astype(float)
+            label = int((u in {3, 17} and d_i >= 45 and rng.random() < 0.45))
+            if label:
+                vals += rng.integers(5, 15, size=4)
+            rows.append([f"user_{u:03d}", day, *vals, label])
+    frame = pd.DataFrame(rows, columns=[
+        "user_id", "date", "logon_count", "file_count", "email_count",
+        "distinct_pc_count", "label"
+    ])
+    path.parent.mkdir(parents=True, exist_ok=True)
+    frame.to_csv(path, index=False)
+    return path
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--input", type=str, default=None, help="Prepared user-day feature CSV")
+    parser.add_argument("--synthetic", action="store_true", help="Run smoke test on synthetic data")
+    args = parser.parse_args()
+    RESULTS.mkdir(parents=True, exist_ok=True)
+    if args.synthetic:
+        input_path = make_synthetic(ROOT / "data" / "processed" / "synthetic_user_day_features.csv")
+    elif args.input:
+        input_path = Path(args.input)
+    else:
+        parser.error("Provide --synthetic or --input path/to/user_day_features.csv")
+
+    frame, feature_cols = load_user_day_csv(str(input_path))
+    train, test = chronological_split(frame, train_fraction=0.7)
+    X_train = train[feature_cols].to_numpy(dtype=float)
+    X_test = test[feature_cols].to_numpy(dtype=float)
+
+    # Fit preprocessing on training only.
+    scaler = StandardScaler()
+    X_train_s = scaler.fit_transform(np.log1p(np.clip(X_train, a_min=0, a_max=None)))
+    X_test_s = scaler.transform(np.log1p(np.clip(X_test, a_min=0, a_max=None)))
+
+    ae = AutoencoderDetector(epochs=12, batch_size=128).fit(X_train_s)
+    iso = IsolationForestDetector().fit(X_train_s)
+    ae_train, iso_train = ae.score(X_train_s), iso.score(X_train_s)
+    ae_test, iso_test = ae.score(X_test_s), iso.score(X_test_s)
+
+    cal_ae, cal_iso = PercentileCalibrator().fit(ae_train), PercentileCalibrator().fit(iso_train)
+    ae_cal, iso_cal = cal_ae.transform(ae_test), cal_iso.transform(iso_test)
+    fused = late_fusion(ae_cal, iso_cal)
+    fixed_threshold = adaptive_risk_threshold(late_fusion(cal_ae.transform(ae_train), cal_iso.transform(iso_train)), 0.98)
+    alerts = fused >= fixed_threshold
+
+    # Sequential drift scan by date batches. It logs a simple score, not a calibrated hypothesis test.
+    train_ref = pd.DataFrame(X_train_s, columns=feature_cols)
+    drift_value = population_shift_score(train_ref, pd.DataFrame(X_test_s, columns=feature_cols))
+    updated_reference = adaptive_reference_scores(
+        late_fusion(cal_ae.transform(ae_train), cal_iso.transform(iso_train)), fused
+    )
+    adaptive_threshold = adaptive_risk_threshold(updated_reference, 0.98)
+
+    scored = test[["user_id", "date"]].copy()
+    scored["ae_raw_score"] = ae_test
+    scored["if_raw_score"] = iso_test
+    scored["ae_percentile"] = ae_cal
+    scored["if_percentile"] = iso_cal
+    scored["fused_score"] = fused
+    scored["fixed_threshold_alert"] = alerts.astype(int)
+    scored["adaptive_threshold_candidate"] = adaptive_threshold
+    scored["drift_score_exploratory"] = drift_value
+
+    label_col = next((c for c in ["label", "is_insider"] if c in test.columns), None)
+    summary = {
+        "input": str(input_path),
+        "n_rows": int(len(frame)),
+        "n_train": int(len(train)),
+        "n_test": int(len(test)),
+        "features": feature_cols,
+        "fixed_threshold": float(fixed_threshold),
+        "candidate_adaptive_threshold": float(adaptive_threshold),
+        "exploratory_drift_score": float(drift_value),
+        "fixed_alert_count": int(alerts.sum()),
+        "ranking_stability_placeholder": None,
+        "label_evaluation": None,
+        "notes": [
+            "Synthetic mode is only a code smoke test, not research evidence.",
+            "Labels, if present, are excluded from features and used only for post-hoc evaluation.",
+            "Adaptive threshold shown here is a candidate computed after the test window; do not use future information in a real online experiment.",
+            "The drift score is an exploratory mean-shift statistic and needs comparison/validation."
+        ]
+    }
+    if label_col:
+        y = test[label_col].fillna(0).astype(int).to_numpy()
+        summary["label_evaluation"] = evaluate_labels(y, fused, fixed_threshold)
+    scored.to_csv(RESULTS / "scored_user_days.csv", index=False)
+    with open(RESULTS / "experiment_summary.json", "w", encoding="utf-8") as f:
+        json.dump(summary, f, indent=2, default=str)
+    print(json.dumps(summary, indent=2, default=str))
+    print(f"\nSaved: {RESULTS / 'scored_user_days.csv'}")
+    print(f"Saved: {RESULTS / 'experiment_summary.json'}")
+
+if __name__ == "__main__":
+    main()
+
+===== FILE: \src\run_rea_experiment.py =====
+
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+
+from src.rea import rea_row_scores
+
+
+ROOT = Path(__file__).resolve().parents[1]
+RESULTS = ROOT / "experiments" / "results"
+
+SHAP_PATH = RESULTS / "shap_explanations.csv"
+SCORES_PATH = RESULTS / "ae_if_fair_anomaly_scores.csv"
+
+TOP_K_VALUES = [1, 3, 5]
+
+
+def main():
+    if not SHAP_PATH.exists():
+        raise FileNotFoundError(
+            f"{SHAP_PATH} not found. Run "
+            "'python -m src.run_shap_experiment' first."
+        )
+
+    print("Loading saved SHAP explanations...")
+    shap_df = pd.read_csv(SHAP_PATH, parse_dates=["date"])
+
+    required = {
+        "sample_index",
+        "feature",
+        "feature_value_scaled",
+        "shap_value",
+        "user_id",
+        "date",
+    }
+
+    missing = required - set(shap_df.columns)
+    if missing:
+        raise ValueError(f"Missing SHAP columns: {sorted(missing)}")
+
+    # Each sample must have one contribution per feature.
+    if shap_df.duplicated(["sample_index", "feature"]).any():
+        raise ValueError("Duplicate sample/feature explanations found.")
+
+    values_wide = shap_df.pivot(
+        index="sample_index",
+        columns="feature",
+        values="feature_value_scaled",
+    )
+
+    contrib_wide = shap_df.pivot(
+        index="sample_index",
+        columns="feature",
+        values="shap_value",
+    )
+
+    values_wide = values_wide.sort_index(axis=1)
+    contrib_wide = contrib_wide.reindex(
+        index=values_wide.index,
+        columns=values_wide.columns,
+    )
+
+    if values_wide.isna().any().any() or contrib_wide.isna().any().any():
+        raise ValueError("Missing values found in explanation matrices.")
+
+    sample_metadata = (
+        shap_df.sort_values("sample_index")
+        .drop_duplicates("sample_index")
+        .set_index("sample_index")
+        .reindex(values_wide.index)
+    )
+
+    values = values_wide.to_numpy(dtype=float)
+    contributions = contrib_wide.to_numpy(dtype=float)
+
+    # Approximate risk groups based on absolute anomaly scores.
+    # These are relative groups, not calibrated probability levels.
+    if SCORES_PATH.exists():
+        score_df = pd.read_csv(SCORES_PATH, parse_dates=["date"])
+
+        if {"user_id", "date", "combined_score"}.issubset(score_df.columns):
+            score_lookup = score_df[
+                ["user_id", "date", "combined_score"]
+            ].copy()
+
+            score_lookup["date"] = pd.to_datetime(
+                score_lookup["date"]
+            ).dt.normalize()
+
+            sample_metadata = sample_metadata.copy()
+            sample_metadata["date"] = pd.to_datetime(
+                sample_metadata["date"]
+            ).dt.normalize()
+
+            sample_metadata = sample_metadata.reset_index().merge(
+                score_lookup,
+                on=["user_id", "date"],
+                how="left",
+                validate="one_to_one",
+            ).set_index("sample_index")
+
+            risk_scores = sample_metadata["combined_score"]
+        else:
+            risk_scores = pd.Series(
+                np.nan, index=sample_metadata.index
+            )
+    else:
+        risk_scores = pd.Series(
+            np.nan, index=sample_metadata.index
+        )
+
+    # Fall back to anomaly scores already saved with the SHAP rows.
+    if risk_scores.isna().all():
+        risk_scores = (
+            shap_df.groupby("sample_index")["anomaly_score"]
+            .first()
+            .reindex(values_wide.index)
+        )
+
+    if risk_scores.isna().any():
+        raise ValueError(
+            "Some samples have no risk score. Check user/date matching "
+            "or the saved SHAP output."
+        )
+
+    # Rank-based low, medium and high groups within this explained sample.
+    ranks = risk_scores.rank(method="first", pct=True)
+
+    risk_levels = np.where(
+        ranks <= 1 / 3,
+        "low",
+        np.where(ranks <= 2 / 3, "medium", "high"),
+    )
+
+    rows = []
+
+    for top_k in TOP_K_VALUES:
+        scores = rea_row_scores(
+            contributions,
+            values,
+            top_k=top_k,
+        )
+
+        for position, sample_index in enumerate(values_wide.index):
+            rows.append({
+                "sample_index": sample_index,
+                "user_id": sample_metadata.loc[sample_index, "user_id"],
+                "date": sample_metadata.loc[sample_index, "date"],
+                "risk_score": float(risk_scores.loc[sample_index]),
+                "risk_level": risk_levels[position],
+                "top_k": top_k,
+                "rea_score": float(scores[position]),
+            })
+
+    row_results = pd.DataFrame(rows)
+    row_path = RESULTS / "rea_row_scores.csv"
+    row_results.to_csv(row_path, index=False)
+
+    summary = (
+        row_results.groupby(["top_k", "risk_level"], observed=True)
+        .agg(
+            sample_count=("rea_score", "size"),
+            mean_rea=("rea_score", "mean"),
+            median_rea=("rea_score", "median"),
+            std_rea=("rea_score", "std"),
+        )
+        .reset_index()
+    )
+
+    summary_path = RESULTS / "rea_risk_level_summary.csv"
+    summary.to_csv(summary_path, index=False)
+
+    print("\nREA summary by risk group:")
+    print(summary.to_string(index=False))
+    print("\nSaved row-level scores:", row_path)
+    print("Saved risk-level summary:", summary_path)
+
+    print(
+        "\nInterpretation: REA is a provisional consistency proxy. "
+        "Risk groups are relative ranks within the explained sample; "
+        "the results do not establish detection accuracy or causal "
+        "explanation correctness."
+    )
+
+
+if __name__ == "__main__":
+    main()
+
+===== FILE: \src\run_scenario_evaluation.py =====
+
+from pathlib import Path
+
+import pandas as pd
+
+
+ROOT = Path(__file__).resolve().parents[1]
+ANSWER_PATH = ROOT / "data" / "reference" / "answers" / "insiders.csv"
+SCORES_PATH = ROOT / "experiments" / "results" / "ae_if_fair_anomaly_scores.csv"
+RESULTS = ROOT / "experiments" / "results"
+
+
+def normalize_user(series):
+    return series.astype("string").str.strip().str.upper()
+
+
+def main():
+    if not ANSWER_PATH.exists():
+        raise FileNotFoundError(f"Answer key not found: {ANSWER_PATH}")
+
+    if not SCORES_PATH.exists():
+        raise FileNotFoundError(f"Anomaly scores not found: {SCORES_PATH}")
+
+    answers = pd.read_csv(ANSWER_PATH)
+    scores = pd.read_csv(SCORES_PATH)
+
+    required_answers = {"user", "start", "end", "scenario"}
+    required_scores = {
+        "user_id", "date", "if_alert", "ae_alert", "combined_alert"
+    }
+
+    missing_answers = required_answers - set(answers.columns)
+    missing_scores = required_scores - set(scores.columns)
+
+    if missing_answers:
+        raise ValueError(
+            f"Missing answer-key columns: {sorted(missing_answers)}"
+        )
+
+    if missing_scores:
+        raise ValueError(
+            f"Missing score columns: {sorted(missing_scores)}"
+        )
+
+    # Parse dates and normalize user identifiers.
+    answers["start"] = pd.to_datetime(answers["start"], errors="coerce")
+    answers["end"] = pd.to_datetime(answers["end"], errors="coerce")
+    scores["date"] = pd.to_datetime(scores["date"], errors="coerce")
+
+    answers["user_key"] = normalize_user(answers["user"])
+    scores["user_key"] = normalize_user(scores["user_id"])
+
+    answers = answers.dropna(
+        subset=["user_key", "start", "end"]
+    ).copy()
+    scores = scores.dropna(
+        subset=["user_key", "date"]
+    ).copy()
+
+    for column in ["start", "end"]:
+        answers[column] = answers[column].dt.normalize()
+
+    scores["date"] = scores["date"].dt.normalize()
+
+    # Exclude malformed scenario intervals.
+    answers = answers[answers["start"] <= answers["end"]].copy()
+
+    # Alert columns must be interpretable as binary flags.
+    alert_columns = ["if_alert", "ae_alert", "combined_alert"]
+    for column in alert_columns:
+        scores[column] = pd.to_numeric(scores[column], errors="coerce")
+
+        if scores[column].isna().any():
+            raise ValueError(f"Invalid values in {column}.")
+
+        if not scores[column].isin([0, 1, 0.0, 1.0, True, False]).all():
+            raise ValueError(f"{column} must contain binary 0/1 values.")
+
+        scores[column] = scores[column].astype(int)
+
+    if scores.duplicated(["user_key", "date"]).any():
+        raise ValueError(
+            "Duplicate user/date score rows found. Resolve duplicates "
+            "before scenario evaluation."
+        )
+
+    score_users = set(scores["user_key"])
+    score_dates = set(scores["date"])
+
+    results = []
+
+    for _, scenario in answers.iterrows():
+        user_key = scenario["user_key"]
+        start = scenario["start"]
+        end = scenario["end"]
+
+        user_scores = scores[
+            (scores["user_key"] == user_key)
+            & (scores["date"] >= start)
+            & (scores["date"] <= end)
+        ]
+
+        # A scenario is eligible only if at least one scored user-day
+        # overlaps its date window.
+        eligible = not user_scores.empty
+
+        results.append({
+            "scenario": scenario["scenario"],
+            "user": scenario["user"],
+            "start": start.date().isoformat(),
+            "end": end.date().isoformat(),
+            "window_days_inclusive": (end - start).days + 1,
+            "user_found_in_scores": user_key in score_users,
+            "any_scored_dates_in_window": any(
+                start <= d <= end for d in score_dates
+            ),
+            "eligible": eligible,
+            "scored_user_days": len(user_scores),
+            "if_alerts_in_window": int(user_scores["if_alert"].sum()),
+            "ae_alerts_in_window": int(user_scores["ae_alert"].sum()),
+            "combined_alerts_in_window": int(
+                user_scores["combined_alert"].sum()
+            ),
+            "if_any_alert": bool(user_scores["if_alert"].any()),
+            "ae_any_alert": bool(user_scores["ae_alert"].any()),
+            "combined_any_alert": bool(
+                user_scores["combined_alert"].any()
+            ),
+        })
+
+    detail = pd.DataFrame(results)
+
+    detail_path = RESULTS / "scenario_window_evaluation.csv"
+    detail.to_csv(detail_path, index=False)
+
+    eligible = detail[detail["eligible"]].copy()
+
+    summary_rows = []
+    for model in ["if", "ae", "combined"]:
+        alert_col = f"{model}_any_alert"
+        count_col = f"{model}_alerts_in_window"
+
+        summary_rows.append({
+            "model": model,
+            "answer_key_scenarios": len(answers),
+            "eligible_scenarios": len(eligible),
+            "scenarios_with_any_alert": int(eligible[alert_col].sum()),
+            "total_alerts_in_eligible_windows": int(
+                eligible[count_col].sum()
+            ),
+            "scenario_window_coverage_percent": (
+                round(100 * eligible[alert_col].mean(), 2)
+                if len(eligible) else float("nan")
+            ),
+        })
+
+    summary = pd.DataFrame(summary_rows)
+    summary_path = RESULTS / "scenario_window_summary.csv"
+    summary.to_csv(summary_path, index=False)
+
+    print("Answer-key scenarios:", len(answers))
+    print("Eligible scenarios:", len(eligible))
+    print("Scenarios without scored user-days:", len(detail) - len(eligible))
+    print("\nScenario-window summary:")
+    print(summary.to_string(index=False))
+    print("\nSaved scenario details:", detail_path)
+    print("Saved scenario summary:", summary_path)
+
+    print(
+        "\nInterpretation: a scenario window is not a confirmed malicious "
+        "label for every day in that interval. These results report alert "
+        "coverage within available windows, not precision, recall, or "
+        "verified detection accuracy."
+    )
+
+
+if __name__ == "__main__":
+    main()
+
+===== FILE: \src\run_shap_direction_analysis.py =====
+
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+
+
+ROOT = Path(__file__).resolve().parents[1]
+RESULTS = ROOT / "experiments" / "results"
+SHAP_PATH = RESULTS / "shap_explanations.csv"
+
+def main():
+    if not SHAP_PATH.exists():
+        raise FileNotFoundError(f"Missing file: {SHAP_PATH}")
+
+    df = pd.read_csv(SHAP_PATH)
+
+    required = {
+        "sample_index", "shap_value", "anomaly_score"
+    }
+    missing = required - set(df.columns)
+    if missing:
+        raise ValueError(f"Missing columns: {sorted(missing)}")
+
+    df["shap_value"] = pd.to_numeric(
+        df["shap_value"], errors="raise"
+    )
+
+    # Calculate direction measures for each explained sample.
+    rows = []
+
+    for sample_id, group in df.groupby("sample_index", sort=True):
+        shap = group["shap_value"].to_numpy(dtype=float)
+        total = np.abs(shap).sum()
+
+        if not np.isfinite(shap).all():
+            raise ValueError(f"Non-finite SHAP values for {sample_id}")
+
+        if total > 1e-12:
+            positive_mass = np.abs(shap[shap > 0]).sum() / total
+            negative_mass = np.abs(shap[shap < 0]).sum() / total
+            net_direction = shap.sum() / total
+        else:
+            positive_mass = np.nan
+            negative_mass = np.nan
+            net_direction = np.nan
+
+        first = group.iloc[0]
+        rows.append({
+            "sample_index": sample_id,
+            "user_id": first.get("user_id", ""),
+            "date": first.get("date", ""),
+            "anomaly_score": first["anomaly_score"],
+            "positive_shap_mass_fraction": positive_mass,
+            "negative_shap_mass_fraction": negative_mass,
+            "net_directional_alignment": net_direction,
+        })
+
+    result = pd.DataFrame(rows)
+
+    # Relative risk groups within this explained sample.
+    ranks = result["anomaly_score"].rank(
+        method="first", pct=True
+    )
+    result["risk_level"] = np.where(
+        ranks <= 1 / 3,
+        "low",
+        np.where(ranks <= 2 / 3, "medium", "high"),
+    )
+
+    row_path = RESULTS / "shap_directional_alignment_rows.csv"
+    result.to_csv(row_path, index=False)
+
+    summary = (
+        result.groupby("risk_level", observed=True)
+        .agg(
+            sample_count=("sample_index", "size"),
+            mean_anomaly_score=("anomaly_score", "mean"),
+            mean_positive_mass=(
+                "positive_shap_mass_fraction", "mean"
+            ),
+            mean_negative_mass=(
+                "negative_shap_mass_fraction", "mean"
+            ),
+            mean_net_direction=(
+                "net_directional_alignment", "mean"
+            ),
+        )
+        .reindex(["low", "medium", "high"])
+        .reset_index()
+    )
+
+    summary_path = RESULTS / "shap_directional_alignment_summary.csv"
+    summary.to_csv(summary_path, index=False)
+
+    print("\nSHAP directional analysis:")
+    print(summary.round(4).to_string(index=False))
+    print("\nSaved:", row_path)
+    print("Saved:", summary_path)
+    print(
+        "\nInterpretation: positive SHAP values increase the "
+        "explained model output; negative values decrease it. "
+        "These are attribution-direction measures, not measures "
+        "of explanation correctness or detection accuracy."
+    )
+
+
+if __name__ == "__main__":
+    main()
+
+===== FILE: \src\run_shap_experiment.py =====
+
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+from sklearn.preprocessing import StandardScaler
+
+from src.data_loader import load_user_day_data
+from src.models import IsolationForestDetector
+from src.explainability import explain_isolation_forest
+
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA_PATH = ROOT / "data" / "processed" / "feature_matrix_v1.parquet"
+RESULTS = ROOT / "experiments" / "results"
+
+RANDOM_STATE = 42
+N_ESTIMATORS = 200
+MAX_BACKGROUND = 20
+MAX_EXPLANATIONS = 50
+
+
+def main():
+    RESULTS.mkdir(parents=True, exist_ok=True)
+
+    print("Loading dataset...")
+    frame, feature_cols = load_user_day_data(str(DATA_PATH))
+
+    frame = frame.sort_values(
+        ["date", "user_id"]
+    ).reset_index(drop=True)
+
+    # Reproduce the same chronological split as the main experiment.
+    unique_dates = np.sort(frame["date"].unique())
+    cut = int(len(unique_dates) * 0.70)
+    cut = max(1, min(cut, len(unique_dates) - 1))
+    cutoff_date = unique_dates[cut]
+
+    train = frame[frame["date"] < cutoff_date].copy()
+    test = frame[frame["date"] >= cutoff_date].copy()
+
+    scaler = StandardScaler()
+
+    X_train = scaler.fit_transform(
+        train[feature_cols].to_numpy(dtype=float)
+    )
+    X_test = scaler.transform(
+        test[feature_cols].to_numpy(dtype=float)
+    )
+
+    # Fit the same type of detector on training data only.
+    detector = IsolationForestDetector(
+        random_state=RANDOM_STATE,
+        n_estimators=N_ESTIMATORS,
+    ).fit(X_train)
+
+    # Select high-scoring test records using the fitted model.
+    test_scores = detector.score(X_test)
+
+    number_to_explain = min(
+        MAX_EXPLANATIONS, len(X_test)
+    )
+
+    selected_indices = np.argsort(test_scores)[
+        -number_to_explain:
+    ][::-1]
+
+    X_selected = X_test[selected_indices]
+
+    metadata = test.iloc[selected_indices][
+        ["user_id", "date"]
+    ].reset_index(drop=True)
+
+    print("Training rows:", len(train))
+    print("Test rows:", len(test))
+    print("Features:", len(feature_cols))
+    print("Selected test records:", len(X_selected))
+    print("Calculating SHAP values...")
+
+    # Use a small, deterministic background sample from training data.
+    rng = np.random.default_rng(RANDOM_STATE)
+    background_size = min(
+        MAX_BACKGROUND, len(X_train)
+    )
+    background_indices = rng.choice(
+        len(X_train),
+        size=background_size,
+        replace=False,
+    )
+    background = X_train[background_indices]
+
+    explanations = explain_isolation_forest(
+        model=detector,
+        background_data=background,
+        samples_to_explain=X_selected,
+        feature_names=feature_cols,
+        max_background=MAX_BACKGROUND,
+    )
+
+    # Map each explanation back to its test record.
+    explanations["user_id"] = explanations[
+        "sample_index"
+    ].map(metadata["user_id"])
+
+    explanations["date"] = explanations[
+        "sample_index"
+    ].map(metadata["date"])
+
+    output_path = RESULTS / "shap_explanations.csv"
+    explanations.to_csv(output_path, index=False)
+
+    importance = (
+        explanations.groupby("feature")["absolute_shap_value"]
+        .mean()
+        .sort_values(ascending=False)
+        .rename("mean_absolute_shap")
+        .reset_index()
+    )
+
+    importance_path = RESULTS / "shap_feature_importance.csv"
+    importance.to_csv(importance_path, index=False)
+
+    print("\nTop 10 features by mean absolute SHAP value:")
+    print(importance.head(10).to_string(index=False))
+
+    print("\nSaved SHAP explanations to:", output_path)
+    print("Saved feature importance to:", importance_path)
+    print(
+        "\nNote: These explanations come from a model fitted "
+        "on training data only. They do not establish that "
+        "an observation is malicious."
+    )
+
+
+if __name__ == "__main__":
+    main()
+
+===== FILE: \src\test_drift.py =====
+
+import numpy as np
+from src.drift import DriftAwareRecalibrator
+
+# Historical scores establish the initial reference.
+history = np.linspace(0.1, 0.8, 500)
+
+recalibrator = DriftAwareRecalibrator(
+    quantile=0.98,
+    max_history=5000,
+    min_reference=100,
+).fit(history)
+
+# Batch 1: score using the initial historical reference.
+batch1 = np.linspace(0.2, 0.9, 100)
+
+result1 = recalibrator.process_batch(
+    batch_scores=batch1,
+    batch_start="2010-10-01",
+    drift_score=0.1,
+    drift_limit=0.5,
+)
+
+print("Batch 1 threshold used:", result1["threshold_used"])
+print("Batch 1 alerts:", result1["alerts"].sum())
+print("Batch 1 drift detected:", result1["drift_detected"])
+
+# Batch 2: simulated drift is detected.
+batch2 = np.linspace(0.5, 1.2, 100)
+
+result2 = recalibrator.process_batch(
+    batch_scores=batch2,
+    batch_start="2010-10-08",
+    drift_score=0.8,
+    drift_limit=0.5,
+)
+
+print("\nBatch 2 threshold used:", result2["threshold_used"])
+print("Batch 2 alerts:", result2["alerts"].sum())
+print("Batch 2 drift detected:", result2["drift_detected"])
+print("Threshold for next batch:", result2["threshold_next_batch"])
+
+print("\nRecalibration log:")
+print(recalibrator.get_log().to_string(index=False))
+
+# Basic chronological safety check.
+assert result2["threshold_used"] == result1["threshold_next_batch"]
+print("\nPASS: Each batch uses a threshold available before that batch.")
+
+===== FILE: \src\test_explainability.py =====
+
+import numpy as np
+
+from src.data_loader import load_user_day_data
+from src.models import IsolationForestDetector
+from src.explainability import explain_isolation_forest
+
+
+DATA_PATH = "data/processed/feature_matrix_v1.parquet"
+
+
+def main():
+    print("Loading dataset...")
+
+    frame, feature_cols = load_user_day_data(DATA_PATH)
+
+    # Use a small sample to test the pipeline.
+    X = frame[feature_cols].to_numpy(dtype=float)
+
+    rng = np.random.default_rng(42)
+    indices = rng.choice(
+        len(X),
+        size=min(500, len(X)),
+        replace=False,
+    )
+
+    X_small = X[indices]
+
+    # Fit a small test model on the sample.
+    # This is a functionality test, not the final experiment.
+    model = IsolationForestDetector(
+        random_state=42,
+        n_estimators=50,
+    ).fit(X_small)
+
+    # Explain only five records.
+    background = X_small[:100]
+    samples = X_small[100:105]
+
+    if len(samples) == 0:
+        raise ValueError("Not enough records for the SHAP test.")
+
+    print("Features:", len(feature_cols))
+    print("Background rows:", len(background))
+    print("Rows to explain:", len(samples))
+    print("Computing SHAP values...")
+
+    explanations = explain_isolation_forest(
+        model=model,
+        background_data=background,
+        samples_to_explain=samples,
+        feature_names=feature_cols,
+        max_background=20,
+    )
+
+    print("\nSHAP test completed.")
+    print(explanations.head(10).to_string(index=False))
+
+    print("\nTop features by mean absolute SHAP value:")
+    importance = (
+        explanations.groupby("feature")["absolute_shap_value"]
+        .mean()
+        .sort_values(ascending=False)
+    )
+
+    print(importance.head(10).to_string())
+
+    print("\nThis is a small functionality test only.")
+
+
+if __name__ == "__main__":
+    main()
+
+===== FILE: \src\test_rea_metric.py =====
+
+import numpy as np
+
+from src.rea import candidate_rea_score, rea_row_scores
+
+
+def main():
+    # Synthetic test data only.
+    contributions = np.array([
+        [0.9, 0.1, 0.0],
+        [0.9, 0.1, 0.0],
+    ])
+
+    values = np.array([
+        [2.0, 0.2, 0.1],
+        [0.2, 2.0, 0.1],
+    ])
+
+    scores = rea_row_scores(
+        contributions,
+        values,
+        top_k=2,
+    )
+
+    assert np.isclose(scores[0], 0.9)
+    assert np.isclose(scores[1], 0.1)
+
+    overall = candidate_rea_score(
+        contributions,
+        values,
+        high_risk_mask=np.array([True, True]),
+        top_k=2,
+    )
+
+    assert np.isclose(overall, 0.5)
+
+    high_only = candidate_rea_score(
+        contributions,
+        values,
+        high_risk_mask=np.array([True, False]),
+        top_k=2,
+    )
+
+    assert np.isclose(high_only, 0.9)
+
+    empty = candidate_rea_score(
+        contributions,
+        values,
+        high_risk_mask=np.array([False, False]),
+        top_k=2,
+    )
+
+    assert np.isnan(empty)
+
+    print("REA metric tests passed.")
+    print("Row REA scores:", scores.tolist())
+    print("Mean REA score:", round(overall, 4))
+    print("First-row REA score:", round(high_only, 4))
+    print("Empty-mask test passed.")
+
+
+if __name__ == "__main__":
+    main()
+
+===== FILE: \src\__init__.py =====
+
+===== DATASET METADATA =====
+
+File                                                 
+----                                                 
+\data\processed\feature_matrix_v1.parquet            
+\data\processed\master_behavioral_matrix.parquet     
+\data\processed\synthetic_user_day_features.csv      
+\data\reference\answers\insiders.csv                 
+\data\reference\answers\r2.csv                       
+\data\reference\answers\r3.1-1.csv                   
+\data\reference\answers\r3.1-2.csv                   
+\data\reference\answers\r3.2-1.csv                   
+\data\reference\answers\r3.2-2.csv                   
+\data\reference\answers\r4.1-1.csv                   
+\data\reference\answers\r4.1-2.csv                   
+\data\reference\answers\r4.1-3.csv                   
+\data\reference\answers\r5.1-1.csv                   
+\data\reference\answers\r5.1-2.csv                   
+\data\reference\answers\r5.1-3.csv                   
+\data\reference\answers\r5.1-4.csv                   
+\data\reference\answers\r6.1-1.csv                   
+\data\reference\answers\r6.1-2.csv                   
+\data\reference\answers\r6.1-3.csv                   
+\data\reference\answers\r6.1-5.csv                   
+\data\reference\answers\r6.2-1.csv                   
+\data\reference\answers\r6.2-2.csv                   
+\data\reference\answers\r6.2-3.csv                   
+\data\reference\answers\r6.2-4.csv                   
+\data\reference\answers\r6.2-5.csv                   
+\data\reference\answers\r4.2-1\r4.2-1-AAM0658.csv    
+\data\reference\answers\r4.2-1\r4.2-1-AJR0932.csv    
+\data\reference\answers\r4.2-1\r4.2-1-BDV0168.csv    
+\data\reference\answers\r4.2-1\r4.2-1-BIH0745.csv    
+\data\reference\answers\r4.2-1\r4.2-1-BLS0678.csv    
+\data\reference\answers\r4.2-1\r4.2-1-BTL0226.csv    
+\data\reference\answers\r4.2-1\r4.2-1-CAH0936.csv    
+\data\reference\answers\r4.2-1\r4.2-1-DCH0843.csv    
+\data\reference\answers\r4.2-1\r4.2-1-EHB0824.csv    
+\data\reference\answers\r4.2-1\r4.2-1-EHD0584.csv    
+\data\reference\answers\r4.2-1\r4.2-1-FMG0527.csv    
+\data\reference\answers\r4.2-1\r4.2-1-FTM0406.csv    
+\data\reference\answers\r4.2-1\r4.2-1-GHL0460.csv    
+\data\reference\answers\r4.2-1\r4.2-1-HJB0742.csv    
+\data\reference\answers\r4.2-1\r4.2-1-JMB0308.csv    
+\data\reference\answers\r4.2-1\r4.2-1-JRG0207.csv    
+\data\reference\answers\r4.2-1\r4.2-1-KLH0596.csv    
+\data\reference\answers\r4.2-1\r4.2-1-KPC0073.csv    
+\data\reference\answers\r4.2-1\r4.2-1-LJR0523.csv    
+\data\reference\answers\r4.2-1\r4.2-1-LQC0479.csv    
+\data\reference\answers\r4.2-1\r4.2-1-MAR0955.csv    
+\data\reference\answers\r4.2-1\r4.2-1-MAS0025.csv    
+\data\reference\answers\r4.2-1\r4.2-1-MCF0600.csv    
+\data\reference\answers\r4.2-1\r4.2-1-MYD0978.csv    
+\data\reference\answers\r4.2-1\r4.2-1-PPF0435.csv    
+\data\reference\answers\r4.2-1\r4.2-1-RAB0589.csv    
+\data\reference\answers\r4.2-1\r4.2-1-RGG0064.csv    
+\data\reference\answers\r4.2-1\r4.2-1-RKD0604.csv    
+\data\reference\answers\r4.2-1\r4.2-1-TAP0551.csv    
+\data\reference\answers\r4.2-1\r4.2-1-WDD0366.csv    
+\data\reference\answers\r4.2-2\r4.2-2-AAF0535.csv    
+\data\reference\answers\r4.2-2\r4.2-2-ABC0174.csv    
+\data\reference\answers\r4.2-2\r4.2-2-AKR0057.csv    
+\data\reference\answers\r4.2-2\r4.2-2-CCL0068.csv    
+\data\reference\answers\r4.2-2\r4.2-2-CEJ0109.csv    
+\data\reference\answers\r4.2-2\r4.2-2-CQW0652.csv    
+\data\reference\answers\r4.2-2\r4.2-2-DIB0285.csv    
+\data\reference\answers\r4.2-2\r4.2-2-DRR0162.csv    
+\data\reference\answers\r4.2-2\r4.2-2-EDB0714.csv    
+\data\reference\answers\r4.2-2\r4.2-2-EGD0132.csv    
+\data\reference\answers\r4.2-2\r4.2-2-FSC0601.csv    
+\data\reference\answers\r4.2-2\r4.2-2-HBO0413.csv    
+\data\reference\answers\r4.2-2\r4.2-2-HXL0968.csv    
+\data\reference\answers\r4.2-2\r4.2-2-IJM0776.csv    
+\data\reference\answers\r4.2-2\r4.2-2-IKR0401.csv    
+\data\reference\answers\r4.2-2\r4.2-2-IUB0565.csv    
+\data\reference\answers\r4.2-2\r4.2-2-JJM0203.csv    
+\data\reference\answers\r4.2-2\r4.2-2-KRL0501.csv    
+\data\reference\answers\r4.2-2\r4.2-2-LCC0819.csv    
+\data\reference\answers\r4.2-2\r4.2-2-MDH0580.csv    
+\data\reference\answers\r4.2-2\r4.2-2-MOS0047.csv    
+\data\reference\answers\r4.2-2\r4.2-2-NWT0098.csv    
+\data\reference\answers\r4.2-2\r4.2-2-PNL0301.csv    
+\data\reference\answers\r4.2-2\r4.2-2-PSF0133.csv    
+\data\reference\answers\r4.2-2\r4.2-2-RAR0725.csv    
+\data\reference\answers\r4.2-2\r4.2-2-RHL0992.csv    
+\data\reference\answers\r4.2-2\r4.2-2-RMW0542.csv    
+\data\reference\answers\r4.2-2\r4.2-2-TNM0961.csv    
+\data\reference\answers\r4.2-2\r4.2-2-VSS0154.csv    
+\data\reference\answers\r4.2-2\r4.2-2-XHW0498.csv    
+\data\reference\answers\r4.2-3\r4.2-3-BBS0039.csv    
+\data\reference\answers\r4.2-3\r4.2-3-BSS0369.csv    
+\data\reference\answers\r4.2-3\r4.2-3-CCA0046.csv    
+\data\reference\answers\r4.2-3\r4.2-3-CSC0217.csv    
+\data\reference\answers\r4.2-3\r4.2-3-GTD0219.csv    
+\data\reference\answers\r4.2-3\r4.2-3-JGT0221.csv    
+\data\reference\answers\r4.2-3\r4.2-3-JLM0364.csv    
+\data\reference\answers\r4.2-3\r4.2-3-JTM0223.csv    
+\data\reference\answers\r4.2-3\r4.2-3-MPM0220.csv    
+\data\reference\answers\r4.2-3\r4.2-3-MSO0222.csv    
+\data\reference\answers\r5.2-1\r5.2-1-ALT1465.csv    
+\data\reference\answers\r5.2-1\r5.2-1-ALW0764.csv    
+\data\reference\answers\r5.2-1\r5.2-1-AYG1697.csv    
+\data\reference\answers\r5.2-1\r5.2-1-DAS1320.csv    
+\data\reference\answers\r5.2-1\r5.2-1-DNJ0740.csv    
+\data\reference\answers\r5.2-1\r5.2-1-ELT1370.csv    
+\data\reference\answers\r5.2-1\r5.2-1-EPG1196.csv    
+\data\reference\answers\r5.2-1\r5.2-1-ETW0002.csv    
+\data\reference\answers\r5.2-1\r5.2-1-FZG0389.csv    
+\data\reference\answers\r5.2-1\r5.2-1-GFM1815.csv    
+\data\reference\answers\r5.2-1\r5.2-1-IHC0561.csv    
+\data\reference\answers\r5.2-1\r5.2-1-ISW0738.csv    
+\data\reference\answers\r5.2-1\r5.2-1-JKB0287.csv    
+\data\reference\answers\r5.2-1\r5.2-1-JUP1472.csv    
+\data\reference\answers\r5.2-1\r5.2-1-KBC1390.csv    
+\data\reference\answers\r5.2-1\r5.2-1-KEW0198.csv    
+\data\reference\answers\r5.2-1\r5.2-1-MIB0203.csv    
+\data\reference\answers\r5.2-1\r5.2-1-NIV1608.csv    
+\data\reference\answers\r5.2-1\r5.2-1-PBC0077.csv    
+\data\reference\answers\r5.2-1\r5.2-1-PTH0005.csv    
+\data\reference\answers\r5.2-1\r5.2-1-REF1924.csv    
+\data\reference\answers\r5.2-1\r5.2-1-SAF1942.csv    
+\data\reference\answers\r5.2-1\r5.2-1-SLL0193.csv    
+\data\reference\answers\r5.2-1\r5.2-1-TMC0934.csv    
+\data\reference\answers\r5.2-1\r5.2-1-VAH1292.csv    
+\data\reference\answers\r5.2-1\r5.2-1-WHB1247.csv    
+\data\reference\answers\r5.2-1\r5.2-1-WSK1857.csv    
+\data\reference\answers\r5.2-1\r5.2-1-WWW0701.csv    
+\data\reference\answers\r5.2-1\r5.2-1-ZKP0542.csv    
+\data\reference\answers\r5.2-2\r5.2-2-BYO1846.csv    
+\data\reference\answers\r5.2-2\r5.2-2-CHP1711.csv    
+\data\reference\answers\r5.2-2\r5.2-2-CIF1430.csv    
+\data\reference\answers\r5.2-2\r5.2-2-CKP0630.csv    
+\data\reference\answers\r5.2-2\r5.2-2-DCC1119.csv    
+\data\reference\answers\r5.2-2\r5.2-2-GWG0497.csv    
+\data\reference\answers\r5.2-2\r5.2-2-HIS1394.csv    
+\data\reference\answers\r5.2-2\r5.2-2-HMS1658.csv    
+\data\reference\answers\r5.2-2\r5.2-2-HSN0675.csv    
+\data\reference\answers\r5.2-2\r5.2-2-HXP0976.csv    
+\data\reference\answers\r5.2-2\r5.2-2-ICB1354.csv    
+\data\reference\answers\r5.2-2\r5.2-2-ITA0159.csv    
+\data\reference\answers\r5.2-2\r5.2-2-JAL0811.csv    
+\data\reference\answers\r5.2-2\r5.2-2-KSS1005.csv    
+\data\reference\answers\r5.2-2\r5.2-2-LVF1626.csv    
+\data\reference\answers\r5.2-2\r5.2-2-MCP0611.csv    
+\data\reference\answers\r5.2-2\r5.2-2-MDS0680.csv    
+\data\reference\answers\r5.2-2\r5.2-2-MGB1235.csv    
+\data\reference\answers\r5.2-2\r5.2-2-NAH1366.csv    
+\data\reference\answers\r5.2-2\r5.2-2-OKM1092.csv    
+\data\reference\answers\r5.2-2\r5.2-2-OSS1463.csv    
+\data\reference\answers\r5.2-2\r5.2-2-RRS0056.csv    
+\data\reference\answers\r5.2-2\r5.2-2-SIS0042.csv    
+\data\reference\answers\r5.2-2\r5.2-2-SNK1280.csv    
+\data\reference\answers\r5.2-2\r5.2-2-TMT0851.csv    
+\data\reference\answers\r5.2-2\r5.2-2-TNB1616.csv    
+\data\reference\answers\r5.2-2\r5.2-2-TRC1838.csv    
+\data\reference\answers\r5.2-2\r5.2-2-VCF1602.csv    
+\data\reference\answers\r5.2-2\r5.2-2-WDT1634.csv    
+\data\reference\answers\r5.2-2\r5.2-2-ZIE0741.csv    
+\data\reference\answers\r5.2-3\r5.2-3-ACA1126.csv    
+\data\reference\answers\r5.2-3\r5.2-3-CRD0272.csv    
+\data\reference\answers\r5.2-3\r5.2-3-CWW1120.csv    
+\data\reference\answers\r5.2-3\r5.2-3-ELM1123.csv    
+\data\reference\answers\r5.2-3\r5.2-3-GKW0043.csv    
+\data\reference\answers\r5.2-3\r5.2-3-KCM0466.csv    
+\data\reference\answers\r5.2-3\r5.2-3-LAH0463.csv    
+\data\reference\answers\r5.2-3\r5.2-3-MPF0690.csv    
+\data\reference\answers\r5.2-3\r5.2-3-VRP0267.csv    
+\data\reference\answers\r5.2-3\r5.2-3-ZEH0685.csv    
+\data\reference\answers\r5.2-4\r5.2-4-ACM1770.csv    
+\data\reference\answers\r5.2-4\r5.2-4-AMC1883.csv    
+\data\reference\answers\r5.2-4\r5.2-4-ASH0298.csv    
+\data\reference\answers\r5.2-4\r5.2-4-ASH0458.csv    
+\data\reference\answers\r5.2-4\r5.2-4-BDP0096.csv    
+\data\reference\answers\r5.2-4\r5.2-4-CBW1826.csv    
+\data\reference\answers\r5.2-4\r5.2-4-CGF1056.csv    
+\data\reference\answers\r5.2-4\r5.2-4-CPD1525.csv    
+\data\reference\answers\r5.2-4\r5.2-4-DIM0330.csv    
+\data\reference\answers\r5.2-4\r5.2-4-DKG0161.csv    
+\data\reference\answers\r5.2-4\r5.2-4-DQM0809.csv    
+\data\reference\answers\r5.2-4\r5.2-4-GCD0194.csv    
+\data\reference\answers\r5.2-4\r5.2-4-GMB0400.csv    
+\data\reference\answers\r5.2-4\r5.2-4-HBP1076.csv    
+\data\reference\answers\r5.2-4\r5.2-4-IRH1224.csv    
+\data\reference\answers\r5.2-4\r5.2-4-JCC0016.csv    
+\data\reference\answers\r5.2-4\r5.2-4-JIG1593.csv    
+\data\reference\answers\r5.2-4\r5.2-4-JMM0613.csv    
+\data\reference\answers\r5.2-4\r5.2-4-JNR1592.csv    
+\data\reference\answers\r5.2-4\r5.2-4-KDC0996.csv    
+\data\reference\answers\r5.2-4\r5.2-4-MJR0711.csv    
+\data\reference\answers\r5.2-4\r5.2-4-MTP1582.csv    
+\data\reference\answers\r5.2-4\r5.2-4-NKM1738.csv    
+\data\reference\answers\r5.2-4\r5.2-4-NKN1405.csv    
+\data\reference\answers\r5.2-4\r5.2-4-NZL1395.csv    
+\data\reference\answers\r5.2-4\r5.2-4-OFS0030.csv    
+\data\reference\answers\r5.2-4\r5.2-4-OHS0036.csv    
+\data\reference\answers\r5.2-4\r5.2-4-RCG0584.csv    
+\data\reference\answers\r5.2-4\r5.2-4-WCW1013.csv    
+\data\reference\answers\r5.2-4\r5.2-4-WOS1834.csv    
+\experiments\results\ae_if_anomaly_scores.csv        
+\experiments\results\ae_if_fair_anomaly_scores.csv   
+\experiments\results\ae_if_fair_comparison.csv       
+\experiments\results\anomaly_scores.csv              
+\experiments\results\baseline_comparison.csv         
+\experiments\results\cert_r42_scenario_overlap.csv   
+\experiments\results\drift_and_recalibration_log.csv 
+\experiments\results\drift_triggered_anomaly_score...
+\experiments\results\drift_triggered_batch_log.csv   
+\experiments\results\drift_triggered_comparison.csv  
+\experiments\results\historical_drift_calibration.csv
+\experiments\results\ranking_stability.csv           
+\experiments\results\rea_risk_level_summary.csv      
+\experiments\results\rea_row_scores.csv              
+\experiments\results\rea_sensitivity.csv             
+\experiments\results\rea_sensitivity_rows.csv        
+\experiments\results\scenario_window_evaluation.csv  
+\experiments\results\scenario_window_model_compari...
+\experiments\results\scenario_window_summary.csv     
+\experiments\results\scored_user_days.csv            
+\experiments\results\shap_directional_alignment_ro...
+\experiments\results\shap_directional_alignment_su...
+\experiments\results\shap_explanations.csv           
+\experiments\results\shap_feature_importance.csv     
+\experiments\results\user_day_features.csv           
+\experiments\results\backup_before_leakage_fix\ano...
+\experiments\results\backup_before_leakage_fix\bas...
+\experiments\results\backup_before_leakage_fix\dri...
+\experiments\results\backup_before_leakage_fix\ran...
+
+
+
+
+===== PYTHON ENVIRONMENT =====
+Python 3.13.2
+
+python : WARNING: Package(s) not found: torch
+At line:44 char:1
++ python -m pip show pandas numpy scikit-learn 
+tensorflow torch shap st ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (WARNING 
+   : Package(s) not found: torch:String) [], Remote  
+  Exception
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Name: pandas
+Version: 3.1.0
+Summary: Powerful data structures for data analysis, time series, and statistics
+Home-page: https://pandas.pydata.org
+Author: 
+Author-email: The Pandas Development Team <pandas-dev@python.org>
+License-Expression: BSD-3-Clause
+Location: C:\final year project\adaptive_risk_explanation_alignment\.venv\Lib\site-packages
+Requires: numpy, python-dateutil, tzdata
+Required-by: shap, streamlit
+---
+Name: numpy
+Version: 2.5.4
+Summary: Fundamental package for array computing in Python
+Home-page: https://numpy.org
+Author: Travis E. Oliphant et al.
+Author-email: 
+License-Expression: BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0
+Location: C:\final year project\adaptive_risk_explanation_alignment\.venv\Lib\site-packages
+Requires: 
+Required-by: contourpy, h5py, keras, matplotlib, ml_dtypes, pandas, pydeck, scikit-learn, scipy, shap, streamlit, tensorflow
+---
+Name: scikit-learn
+Version: 1.9.1
+Summary: A set of python modules for machine learning and data mining
+Home-page: https://scikit-learn.org
+Author: 
+Author-email: 
+License-Expression: BSD-3-Clause
+Location: C:\final year project\adaptive_risk_explanation_alignment\.venv\Lib\site-packages
+Requires: joblib, narwhals, numpy, scipy, threadpoolctl
+Required-by: shap
+---
+Name: tensorflow
+Version: 2.21.0
+Summary: TensorFlow is an open source machine learning framework for everyone.
+Home-page: https://www.tensorflow.org/
+Author: Google Inc.
+Author-email: packages@tensorflow.org
+License: Apache 2.0
+Location: C:\final year project\adaptive_risk_explanation_alignment\.venv\Lib\site-packages
+Requires: absl-py, astunparse, flatbuffers, gast, google_pasta, grpcio, h5py, keras, libclang, ml_dtypes, numpy, opt_einsum, packaging, protobuf, requests, setuptools, six, termcolor, typing_extensions, wrapt
+Required-by: 
+---
+Name: shap
+Version: 0.54.1
+Summary: A unified approach to explain the output of any machine learning model.
+Home-page: 
+Author: 
+Author-email: Scott Lundberg <slund1@cs.washington.edu>
+License: MIT License
+Location: C:\final year project\adaptive_risk_explanation_alignment\.venv\Lib\site-packages
+Requires: cloudpickle, numpy, packaging, pandas, scikit-learn, scipy, slicer, tqdm
+Required-by: 
+---
+Name: streamlit
+Version: 1.66.1
+Summary: A faster way to build and share data apps
+Home-page: https://streamlit.io
+Author: 
+Author-email: Snowflake Inc <hello@streamlit.io>
+License-Expression: Apache-2.0
+Location: C:\final year project\adaptive_risk_explanation_alignment\.venv\Lib\site-packages
+Requires: altair, anyio, click, itsdangerous, numpy, packaging, pandas, pillow, protobuf, pyarrow, pydeck, python-multipart, requests, starlette, typing-extensions, uvicorn, watchdog, websockets
+Required-by: 
+---
+Name: pyarrow
+Version: 26.0.0
+Summary: Python library for Apache Arrow
+Home-page: https://arrow.apache.org/
+Author: 
+Author-email: 
+License-Expression: Apache-2.0
+Location: C:\final year project\adaptive_risk_explanation_alignment\.venv\Lib\site-packages
+Requires: 
+Required-by: streamlit
+

@@ -1,0 +1,4 @@
+metric,Isolation Forest,Autoencoder,Combined Fusion
+ROC-AUC (Mean ± Std),0.6773 ± 0.0036,0.8283 ± 0.0388,0.7785 ± 0.0183
+PR-AUC (Mean ± Std),0.0045 ± 0.0000,0.0093 ± 0.0019,0.0065 ± 0.0005
+Alert Count (Mean ± Std),1561.3 ± 28.0,1593.3 ± 51.8,1591.3 ± 54.0

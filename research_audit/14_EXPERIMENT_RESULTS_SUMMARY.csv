@@ -1,0 +1,43 @@
+Experiment Category,Evaluation Condition / Model,Evaluated Metric,Measured Value,Benchmark Baseline / Contrast,Research Interpretation
+Detection Performance,Isolation Forest,Alert Count,1576,Fixed 98th Percentile Cutoff,Flags 1.74% of test population
+Detection Performance,Isolation Forest,True Positives,1,266 Ground-Truth Positives,Identifies 1 malicious user-day
+Detection Performance,Isolation Forest,Precision,0.000635,N/A,Authentic precision under 0.29% class imbalance
+Detection Performance,Isolation Forest,Recall,0.003759,N/A,Daily screening recall
+Detection Performance,Isolation Forest,F1-Score,0.001086,N/A,Baseline single-model F1
+Detection Performance,Isolation Forest,ROC-AUC,0.681382,N/A,Threshold-independent ranking
+Detection Performance,Isolation Forest,PR-AUC,0.004558,0.002936 Random Base Rate,Above random chance
+Detection Performance,Autoencoder,Alert Count,1645,Fixed 98th Percentile Cutoff,Flags 1.82% of test population
+Detection Performance,Autoencoder,True Positives,0,266 Ground-Truth Positives,Misses extreme isolation outliers
+Detection Performance,Autoencoder,Precision,0.000000,N/A,Zero precision at 98th percentile cutoff
+Detection Performance,Autoencoder,Recall,0.000000,N/A,Zero recall at 98th percentile cutoff
+Detection Performance,Autoencoder,F1-Score,0.000000,N/A,Single-model baseline
+Detection Performance,Autoencoder,ROC-AUC,0.783811,0.681382 IF Baseline,Highest continuous ranking capacity across population
+Detection Performance,Autoencoder,PR-AUC,0.007158,0.004558 IF Baseline,Highest precision-recall curve integral
+Detection Performance,Combined Late Fusion,Alert Count,1540,Fixed 98th Percentile Cutoff,Lowest false alarm volume (1.70% alert rate)
+Detection Performance,Combined Late Fusion,True Positives,2,266 Ground-Truth Positives,Doubles true positive detection over single models
+Detection Performance,Combined Late Fusion,Precision,0.001299,0.000635 IF Baseline,Doubles precision over Isolation Forest
+Detection Performance,Combined Late Fusion,Recall,0.007519,0.003759 IF Baseline,Doubles daily screening recall
+Detection Performance,Combined Late Fusion,F1-Score,0.002215,0.001086 IF Baseline,Highest screening F1-score
+Detection Performance,Combined Late Fusion,True Negative Rate,0.982974,0.981789 AE Baseline,Highest specificity (98.30% TNR)
+Detection Performance,Combined Late Fusion,ROC-AUC,0.758549,0.681382 IF Baseline,Balanced multi-perspective ranking
+Detection Performance,Combined Late Fusion,PR-AUC,0.005916,0.004558 IF Baseline,Substantially outperforms random guessing
+Scenario Incident Coverage,Isolation Forest,Detected Scenarios,3,20 Eligible Test Scenarios,15.0% scenario coverage
+Scenario Incident Coverage,Autoencoder,Detected Scenarios,1,20 Eligible Test Scenarios,5.0% scenario coverage
+Scenario Incident Coverage,Combined Late Fusion,Detected Scenarios,2,20 Eligible Test Scenarios,10.0% scenario coverage
+Drift Policy Comparison,Fixed Baseline Threshold,Total Alerts Flagged,1576,Fixed Training Threshold,1.74% Alert Rate (TP=1)
+Drift Policy Comparison,Continuous Adaptive Policy,Total Alerts Flagged,2056,Continuous Recalibration,2.27% Alert Rate (+30.5% Alert Inflation; TP=2)
+Drift Policy Comparison,Drift-Triggered Recalibration,Total Alerts Flagged,1795,Calibrated Cutoff (delta=0.0237),1.98% Alert Rate (10 drift triggers in 22 batches; TP=1)
+Explainability Audit,Kernel SHAP (Isolation Forest),Background Size,20,N=20 Training Samples,Actual executed background size in run_shap_experiment.py
+Explainability Audit,Kernel SHAP (Isolation Forest),Explained Samples,50,Top 50 Anomalous User-Days,Top drivers: after_hours_ratio and after_hours_activity
+Risk-Explanation Alignment,Genuine SHAP Attributions,Mean REA Score,0.9928,Std: 0.0060,High alignment between top SHAP features and behavioral surges
+Risk-Explanation Alignment,Shuffled Attribution Baseline,Mean REA Score,0.6014,Std: 0.0294 (30 Trials),Attribution permuting drops REA by 39.15 percentage points
+Risk-Explanation Alignment,Random Uniform Baseline,Mean REA Score,0.4420,Std: 0.0327 (30 Trials),Attributions sampled uniformly from [-1 1]
+Risk-Explanation Alignment,Chance-Corrected REA Index,Adjusted REA,0.9872,(Genuine - Random) / (1 - Random),Confirms authentic explanation-extremity concordance
+Explanation Fidelity,Feature Deletion (Top-1 Masked),Relative Anomaly Drop,16.89%,Median: 14.09%,Score drop upon masking most attributed feature
+Explanation Fidelity,Feature Deletion (Top-2 Masked),Relative Anomaly Drop,37.24%,Median: 35.72%,Substantial score drop
+Explanation Fidelity,Feature Deletion (Top-3 Masked),Relative Anomaly Drop,56.83%,Median: 54.12%,Over 50% anomaly score collapse
+Explanation Fidelity,Feature Deletion (Top-5 Masked),Relative Anomaly Drop,103.82%,Median: 105.31%,Complete collapse of anomaly signal into normal space
+Multi-Seed Stability,Isolation Forest,ROC-AUC (Mean ± Std),0.6773 ± 0.0036,Seeds: 42 100 2026,Exceptionally low variance across seeds
+Multi-Seed Stability,Autoencoder,ROC-AUC (Mean ± Std),0.8283 ± 0.0388,Seeds: 42 100 2026,Strong ranking capacity across all seeds
+Multi-Seed Stability,Combined Late Fusion,ROC-AUC (Mean ± Std),0.7785 ± 0.0183,Seeds: 42 100 2026,Consistent multi-seed ensemble performance
+Multi-Seed Stability,Combined Late Fusion,PR-AUC (Mean ± Std),0.0065 ± 0.0005,Seeds: 42 100 2026,Highly stable PR curve integral

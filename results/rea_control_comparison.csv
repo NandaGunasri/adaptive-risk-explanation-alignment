@@ -1,0 +1,5 @@
+condition,mean_rea,std_rea,median_rea,notes
+Genuine Model SHAP Attributions,0.992836,0.005984,0.992656,Original local attributions from Kernel SHAP
+Shuffled Attribution Baseline (30 Trials),0.601359,0.029393,0.596987,Attributions permuted across features per row
+Random Uniform Baseline (30 Trials),0.441959,0.03268,0.44493,"Attributions sampled uniformly from [-1, 1]"
+Chance-Corrected REA Diagnostic,0.987163,0.0,0.987163,(Genuine - Random) / (1 - Random)

@@ -1,0 +1,7 @@
+metric,value
+Genuine SHAP REA (Mean ± Std),0.9928 ± 0.0060
+Shuffled Control REA (Mean ± Std),0.6014 ± 0.0294
+Random Attribution REA (Mean ± Std),0.4420 ± 0.0327
+Chance-Corrected REA Index,0.9872
+Attribution Drop vs Shuffled,-39.15 percentage points
+Feature-Deletion Fidelity (Top-3 Drop),56.8% score drop

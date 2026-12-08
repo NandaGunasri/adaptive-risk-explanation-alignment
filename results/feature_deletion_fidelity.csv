@@ -1,0 +1,5 @@
+top_k_deleted,mean_relative_score_drop,median_relative_score_drop,std_score_drop,fidelity_confirmed
+1,0.168886,0.140873,0.089237,True
+2,0.372374,0.357198,0.120908,True
+3,0.568302,0.541159,0.153973,True
+5,1.038208,1.053052,0.185732,True
